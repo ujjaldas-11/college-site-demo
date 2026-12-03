@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Nexus ITI</title>
+  <meta name="description" content="Contact Nexus ITI office: phone, email, campus address, office hours, and enquiry form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-contact">
+
+  <a href="#main" class="skip-link">Skip to content</a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" tabindex="-1">
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Nexus ITI home">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">Nexus ITI<small>Industrial Training Institute</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="trades.html">Trades</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <label for="nav-toggle" class="menu-button" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <header class="page-hero">
+      <div class="container">
+        <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+        <span class="eyebrow">Get in touch</span>
+        <h1>Let's talk trades.</h1>
+        <p class="lead">
+          Questions about trade syllabus, fee structure, or campus tours? Reach our institute office by phone, email, or the form below.
+        </p>
+      </div>
+    </header>
+
+    <section>
+      <!-- Pure CSS :target hooks for incoming trade CTAs and form submission -->
+      <span id="enquiry-electrician" class="target-anchor"></span>
+      <span id="enquiry-fitter" class="target-anchor"></span>
+      <span id="enquiry-copa" class="target-anchor"></span>
+      <span id="submitted" class="target-anchor"></span>
+
+      <div class="container contact-grid">
+
+        <!-- Left: details -->
+        <div>
+          <span class="eyebrow">Reach us</span>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">☎</div>
+              <div>
+                <strong>Institute Office</strong>
+                <a href="tel:+913432548910">+91 343 254 8910</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">@</div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:info@nexusiti.edu.in">info@nexusiti.edu.in</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">⌖</div>
+              <div>
+                <strong>Campus Address</strong>
+                <span>Plot 14, Industrial Estate Phase II, Durgapur, West Bengal 713212</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hours">
+            <h3>Office hours</h3>
+            <dl>
+              <dt>Monday – Friday</dt><dd>9:30 AM – 5:00 PM</dd>
+              <dt>Saturday</dt><dd>9:30 AM – 1:30 PM</dd>
+              <dt>Sunday & Gazetted Holidays</dt><dd>Closed</dd>
+            </dl>
+          </div>
+        </div>
+
+        <!-- Right: enquiry form -->
+        <div>
+          <div class="form-card">
+            <!-- Contextual Trade Banners (triggered via :target from trades.html) -->
+            <div class="enquiry-banner banner-electrician" role="status">
+              <strong>Selected Trade: Electrician (2 Years · NCVT)</strong>
+              <p>Complete your contact details below to receive the Electrician syllabus and training details.</p>
+            </div>
+            <div class="enquiry-banner banner-fitter" role="status">
+              <strong>Selected Trade: Fitter (2 Years · NCVT)</strong>
+              <p>Complete your contact details below to receive the Fitter syllabus and training details.</p>
+            </div>
+            <div class="enquiry-banner banner-copa" role="status">
+              <strong>Selected Trade: COPA (1 Year · NCVT)</strong>
+              <p>Complete your contact details below to receive the COPA lab curriculum and training details.</p>
+            </div>
+
+            <!-- Form Submission Feedback Banner (triggered via :target) -->
+            <div class="submit-notice" role="status">
+              <strong>Enquiry Logged — Nexus ITI Office</strong>
+              <p>Thank you for contacting Nexus ITI. For immediate assistance or campus tour scheduling, call +91 343 254 8910 during office hours.</p>
+            </div>
+
+            <span class="eyebrow">Enquiry form</span>
+            <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 1.75rem;">Send us a message.</h2>
+            <form action="#submitted" class="form-grid">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Sharma" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98000 00000" required>
+              </div>
+              <div class="field full">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="applicant@email.com">
+              </div>
+              <div class="field full">
+                <label for="trade">Trade of interest</label>
+                <select id="trade" name="trade">
+                  <option value="">Select a trade</option>
+                  <option value="electrician">Electrician (2 Years · NCVT)</option>
+                  <option value="fitter">Fitter (2 Years · NCVT)</option>
+                  <option value="copa">COPA (1 Year · NCVT)</option>
+                  <option value="counselling">Need career guidance</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Ask about trade syllabus, workshop facilities, or campus tour timings..."></textarea>
+              </div>
+              <div class="full">
+                <button type="submit" class="btn btn-primary">Send enquiry <span class="arrow">→</span></button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP VISUAL -->
+    <section style="padding-top: 0;">
+      <div class="container">
+        <div class="map-placeholder" role="img" aria-label="Campus location map showing Nexus ITI at Plot 14, Industrial Estate Phase II, Durgapur">
+          <span class="road h"></span>
+          <span class="road v"></span>
+          <span class="pin" aria-hidden="true"></span>
+          <span class="map-label">Nexus ITI · Plot 14, Industrial Estate Phase II, Durgapur</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand-mark">N</span><span class="brand-text">Nexus ITI</span></a>
+          <p>NCVT-affiliated Industrial Training Institute delivering hands-on trade education since 1998.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="trades.html">Trades</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Trades</h4>
+          <ul>
+            <li><a href="trades.html#electrician">Electrician</a></li>
+            <li><a href="trades.html#fitter">Fitter</a></li>
+            <li><a href="trades.html#copa">COPA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Plot 14, Industrial Estate Phase II</li>
+            <li>Durgapur, West Bengal 713212</li>
+            <li><a href="tel:+913432548910">+91 343 254 8910</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© 2026 Nexus Industrial Training Institute. All rights reserved.</span>
+        <span>Affiliated to NCVT, DGT · Ministry of Skill Development & Entrepreneurship</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

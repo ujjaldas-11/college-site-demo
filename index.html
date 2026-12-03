@@ -2,343 +2,264 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Westbrook University | Education That Shapes Futures</title>
-  <meta name="description" content="Westbrook University offers distinguished undergraduate and graduate programs, vibrant campus life, and groundbreaking research.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus ITI — Real Skills. Real Opportunities.</title>
+  <meta name="description" content="Nexus Industrial Training Institute (NCVT Affiliated): hands-on ITI trades in Electrician, Fitter, and COPA.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <a class="skip-link" href="#main">Skip to main content</a>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" tabindex="-1">
 
-  <!-- Header -->
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="logo" aria-label="Westbrook University home">
-        <span class="logo-mark">W</span>
-        <span class="logo-text">Westbrook<small>University</small></span>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Nexus ITI home">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">Nexus ITI<small>Industrial Training Institute</small></span>
       </a>
 
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
-      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
-
-      <nav class="main-nav" aria-label="Primary">
-        <ul class="nav-list">
-          <li><a href="#" class="nav-link is-active">Home</a></li>
-          <li><a href="#programs" class="nav-link">Academics</a></li>
-          <li><a href="#cta" class="nav-link">Admissions</a></li>
-          <li><a href="#campus-life" class="nav-link">Campus Life</a></li>
-          <li><a href="#highlights" class="nav-link">Research</a></li>
-          <li><a href="#footer" class="nav-link">About</a></li>
-          <li><a href="#footer" class="nav-link">Contact</a></li>
-        </ul>
-        <a href="#cta" class="btn btn--coral btn--sm nav-cta">Apply Now</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="trades.html">Trades</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="contact.html">Contact</a>
       </nav>
+
+      <label for="nav-toggle" class="menu-button" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
     </div>
   </header>
 
   <main id="main">
 
-    <!-- Hero -->
+    <!-- HERO -->
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow eyebrow--gold">Established 1894 · Ranked Top 50 Nationally</p>
-        <h1>Education That Shapes Futures, Ideas That Change the World.</h1>
-        <p class="hero-text">Join a community of curious thinkers, bold researchers, and compassionate leaders. At Westbrook, you'll find the mentorship, resources, and opportunities to turn your potential into purpose.</p>
-        <div class="btn-group">
-          <a href="#programs" class="btn btn--gold btn--lg">Explore Programs</a>
-          <a href="#cta" class="btn btn--outline-light btn--lg">Apply Now</a>
-        </div>
-        <ul class="hero-stats" aria-label="University at a glance">
-          <li><strong>120+</strong><span>Degree Programs</span></li>
-          <li><strong>14:1</strong><span>Student–Faculty Ratio</span></li>
-          <li><strong>96%</strong><span>Graduate Placement</span></li>
-        </ul>
-      </div>
-    </section>
+      <div class="geo geo-ring" aria-hidden="true"></div>
+      <div class="geo geo-bar" aria-hidden="true"></div>
+      <div class="geo geo-square" aria-hidden="true"></div>
+      <div class="geo geo-tri" aria-hidden="true"></div>
 
-    <!-- Quick Links -->
-    <section class="section section--overlap" aria-labelledby="paths-title">
-      <div class="container">
-        <h2 id="paths-title" class="visually-hidden">Find Your Path</h2>
-        <div class="grid grid--4">
-          <a href="#" class="card card--link">
-            <span class="icon-badge" aria-hidden="true">🎓</span>
-            <h3 class="card-title">Prospective Students</h3>
-            <p class="card-text">Discover programs, tour campus, and start your application.</p>
-            <span class="card-arrow">Get started →</span>
-          </a>
-          <a href="#" class="card card--link">
-            <span class="icon-badge icon-badge--coral" aria-hidden="true">📚</span>
-            <h3 class="card-title">Current Students</h3>
-            <p class="card-text">Access courses, registration, advising, and campus services.</p>
-            <span class="card-arrow">Student portal →</span>
-          </a>
-          <a href="#" class="card card--link">
-            <span class="icon-badge icon-badge--gold" aria-hidden="true">🏛️</span>
-            <h3 class="card-title">Faculty &amp; Staff</h3>
-            <p class="card-text">Resources, HR information, and teaching support tools.</p>
-            <span class="card-arrow">Staff resources →</span>
-          </a>
-          <a href="#" class="card card--link">
-            <span class="icon-badge icon-badge--forest" aria-hidden="true">🤝</span>
-            <h3 class="card-title">Alumni</h3>
-            <p class="card-text">Reconnect, give back, and stay part of the Westbrook family.</p>
-            <span class="card-arrow">Alumni network →</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Programs -->
-    <section id="programs" class="section" aria-labelledby="programs-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Academics</p>
-          <h2 id="programs-title" class="section-title">Featured Programs</h2>
-          <p class="section-sub">Rigorous, interdisciplinary programs designed with industry leaders and taught by world-class faculty.</p>
-        </header>
-
-        <div class="grid grid--4">
-          <article class="card card--program">
-            <div class="media media--teal" role="img" aria-label="Business program"><span aria-hidden="true">📈</span></div>
-            <div class="card-body">
-              <span class="tag">Undergraduate · Graduate</span>
-              <h3 class="card-title">Business &amp; Management</h3>
-              <p class="card-text">Build leadership and analytical skills with real-world case studies and internships.</p>
-              <a href="#" class="link-arrow">Learn More</a>
-            </div>
-          </article>
-          <article class="card card--program">
-            <div class="media media--forest" role="img" aria-label="Computer science program"><span aria-hidden="true">💻</span></div>
-            <div class="card-body">
-              <span class="tag">Undergraduate · Graduate</span>
-              <h3 class="card-title">Computer Science &amp; AI</h3>
-              <p class="card-text">Master software, data, and machine learning in state-of-the-art labs.</p>
-              <a href="#" class="link-arrow">Learn More</a>
-            </div>
-          </article>
-          <article class="card card--program">
-            <div class="media media--coral" role="img" aria-label="Health sciences program"><span aria-hidden="true">🧬</span></div>
-            <div class="card-body">
-              <span class="tag">Undergraduate</span>
-              <h3 class="card-title">Health Sciences</h3>
-              <p class="card-text">Prepare for careers in medicine, nursing, and public health through clinical practice.</p>
-              <a href="#" class="link-arrow">Learn More</a>
-            </div>
-          </article>
-          <article class="card card--program">
-            <div class="media media--gold" role="img" aria-label="Arts and humanities program"><span aria-hidden="true">🎨</span></div>
-            <div class="card-body">
-              <span class="tag">Undergraduate · Graduate</span>
-              <h3 class="card-title">Arts &amp; Humanities</h3>
-              <p class="card-text">Explore creativity, culture, and critical thinking across diverse disciplines.</p>
-              <a href="#" class="link-arrow">Learn More</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="section-foot">
-          <a href="#" class="btn btn--primary">View All Programs</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Highlights -->
-    <section id="highlights" class="section section--tint" aria-labelledby="highlights-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Why Westbrook</p>
-          <h2 id="highlights-title" class="section-title">A Distinctive Education, Delivered with Care</h2>
-          <p class="section-sub">Four reasons thousands of students choose Westbrook every year.</p>
-        </header>
-
-        <div class="grid grid--4">
-          <div class="feature">
-            <span class="icon-badge icon-badge--lg" aria-hidden="true">🔬</span>
-            <h3 class="feature-title">Research Excellence</h3>
-            <p class="card-text">Over $85M in annual research funding with undergraduate lab access from year one.</p>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">NCVT Affiliated · DGT Reg. No. PR-19000482 · Est. 1998</span>
+          <h1>
+            Real Skills.
+            <span class="accent">Real</span>
+            <span class="outline">Opportunities.</span>
+          </h1>
+          <p class="hero-intro">
+            Nexus ITI trains the hands that build, wire, and maintain modern industry.
+            Workshop-first technical programmes aligned with national standards and active employers.
+          </p>
+          <div class="hero-actions">
+            <a href="trades.html" class="btn btn-primary">Explore Trades <span class="arrow">→</span></a>
+            <a href="facilities.html" class="btn btn-outline">Discover Nexus <span class="arrow">→</span></a>
           </div>
-          <div class="feature">
-            <span class="icon-badge icon-badge--lg icon-badge--coral" aria-hidden="true">👩‍🏫</span>
-            <h3 class="feature-title">Expert Mentorship</h3>
-            <p class="card-text">Small classes led by award-winning faculty who know you by name.</p>
-          </div>
-          <div class="feature">
-            <span class="icon-badge icon-badge--lg icon-badge--gold" aria-hidden="true">🌍</span>
-            <h3 class="feature-title">Global Perspective</h3>
-            <p class="card-text">Study abroad in 40+ countries and learn alongside peers from 90 nations.</p>
-          </div>
-          <div class="feature">
-            <span class="icon-badge icon-badge--lg icon-badge--forest" aria-hidden="true">💼</span>
-            <h3 class="feature-title">Career Success</h3>
-            <p class="card-text">Dedicated career services and a network of 60,000+ alumni worldwide.</p>
+
+          <div class="learning-note">
+            <div>
+              <strong>Learn by doing</strong>
+              <p>Over 70% of training hours take place on live workshop benches, control panels, and computer labs.</p>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Campus Life -->
-    <section id="campus-life" class="section" aria-labelledby="campus-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Campus Life</p>
-          <h2 id="campus-title" class="section-title">Student Stories</h2>
-          <p class="section-sub">Hear from the people who make Westbrook a place to belong.</p>
-        </header>
-
-        <div class="grid grid--3">
-          <figure class="card testimonial">
-            <div class="media media--teal media--photo" role="img" aria-label="Photo placeholder: students studying outdoors"><span aria-hidden="true">📷</span></div>
-            <blockquote class="card-body">
-              <p class="quote">“The faculty treated me like a colleague from day one. My research project here led directly to my dream job.”</p>
-              <footer class="person">
-                <span class="avatar" aria-hidden="true">AM</span>
-                <span><strong>Amara Mensah</strong><small>Biology, Class of 2025</small></span>
-              </footer>
-            </blockquote>
-          </figure>
-          <figure class="card testimonial">
-            <div class="media media--coral media--photo" role="img" aria-label="Photo placeholder: student club event"><span aria-hidden="true">📷</span></div>
-            <blockquote class="card-body">
-              <p class="quote">“From the robotics club to late-night study sessions, I found a community that pushed me to grow.”</p>
-              <footer class="person">
-                <span class="avatar avatar--coral" aria-hidden="true">DR</span>
-                <span><strong>Daniel Reyes</strong><small>Computer Science, Class of 2026</small></span>
-              </footer>
-            </blockquote>
-          </figure>
-          <figure class="card testimonial">
-            <div class="media media--forest media--photo" role="img" aria-label="Photo placeholder: campus green in autumn"><span aria-hidden="true">📷</span></div>
-            <blockquote class="card-body">
-              <p class="quote">“Studying abroad through Westbrook changed my worldview. The support I received was extraordinary.”</p>
-              <footer class="person">
-                <span class="avatar avatar--gold" aria-hidden="true">PS</span>
-                <span><strong>Priya Sharma</strong><small>International Relations, Class of 2024</small></span>
-              </footer>
-            </blockquote>
-          </figure>
+        <div class="photo" data-caption="Main Workshop · Precision Bay 01" style="min-height: 480px;">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80" alt="Industrial engineering workshop equipment">
+          <span class="hero-stat-chip">NCVT Certified Trades</span>
+          <div class="photo-gear" aria-hidden="true"></div>
+          <svg class="blueprint-svg" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+            <circle cx="120" cy="120" r="88" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6"/>
+            <circle cx="120" cy="120" r="56" stroke="#F97316" stroke-width="3"/>
+            <path d="M120 20V50M120 190V220M20 120H50M190 120H220" stroke="#38BDF8" stroke-width="2.5"/>
+            <polygon points="120,76 158,142 82,142" stroke="#FFFFFF" stroke-width="2" fill="rgba(56,189,248,0.14)"/>
+            <circle cx="120" cy="120" r="10" fill="#F97316"/>
+          </svg>
         </div>
       </div>
     </section>
 
-    <!-- News & Events -->
-    <section class="section section--tint" aria-labelledby="news-title">
+    <!-- CSS-ONLY TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Electrician</span><span>Fitter</span><span>COPA</span>
+        <span>NCVT Certified</span><span>Workshop Safety</span><span>Precision Measurement</span>
+        <span>Electrician</span><span>Fitter</span><span>COPA</span>
+        <span>NCVT Certified</span><span>Workshop Safety</span><span>Precision Measurement</span>
+      </div>
+    </div>
+
+    <!-- INTRODUCTION -->
+    <section>
+      <div class="container intro-grid">
+        <div>
+          <span class="eyebrow">Who we are</span>
+          <h2>A workshop-first institute built for the industrial economy.</h2>
+        </div>
+        <div>
+          <p class="lead">
+            Nexus Industrial Training Institute prepares young technicians for skilled careers through
+            NCVT-affiliated trades. Our instructors bring years of plant-floor experience, and our
+            bays replicate real industrial working environments.
+          </p>
+          <ul class="intro-points">
+            <li><b>01</b><div><strong>NCVT / DGT Certification</strong><p>Nationally recognised National Trade Certificates (NTC) valid for public-sector and private engineering roles.</p></div></li>
+            <li><b>02</b><div><strong>Industry-Experienced Faculty</strong><p>CITS-qualified instructors with hands-on manufacturing and electrical maintenance backgrounds.</p></div></li>
+            <li><b>03</b><div><strong>Apprenticeship & Placement Cell</strong><p>Dedicated campus drives and NAPS apprenticeship onboarding with regional manufacturing units.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED TRADES -->
+    <section class="section-white">
       <div class="container">
-        <header class="section-head section-head--split">
+        <div class="section-head split">
           <div>
-            <p class="eyebrow">Stay Informed</p>
-            <h2 id="news-title" class="section-title">News &amp; Events</h2>
+            <span class="eyebrow">Featured trades</span>
+            <h2>Three trades. Direct paths to industry.</h2>
           </div>
-          <a href="#" class="link-arrow">View all news</a>
-        </header>
+          <a href="trades.html" class="card-link">Compare all trades <span class="arrow">→</span></a>
+        </div>
 
-        <div class="grid grid--3">
-          <article class="card card--news">
-            <div class="card-body">
-              <div class="meta"><span class="tag tag--coral">News</span><time datetime="2026-11-24">Nov 24, 2026</time></div>
-              <h3 class="card-title">Westbrook Launches $40M Center for Sustainable Energy</h3>
-              <p class="card-text">The new interdisciplinary center will advance clean energy research and train the next generation of engineers.</p>
-              <a href="#" class="link-arrow">Read story</a>
-            </div>
+        <div class="trade-grid">
+          <article class="trade-card">
+            <span class="trade-num">TRADE 01 / 03 · NSQF LEVEL 4</span>
+            <h3>Electrician</h3>
+            <p>Install, test, and maintain residential, commercial, and heavy industrial electrical networks safely.</p>
+            <div class="tags"><span class="tag">2 Years</span><span class="tag">Industrial Wiring</span><span class="tag">Motor Control</span></div>
+            <a href="trades.html#electrician" class="card-link">Explore syllabus <span class="arrow">→</span></a>
           </article>
-          <article class="card card--news">
-            <div class="card-body">
-              <div class="meta"><span class="tag tag--gold">Event</span><time datetime="2026-12-12">Dec 12, 2026</time></div>
-              <h3 class="card-title">Winter Open House for Prospective Students</h3>
-              <p class="card-text">Tour campus, meet faculty, and learn about scholarships and financial aid opportunities.</p>
-              <a href="#" class="link-arrow">Register now</a>
-            </div>
+
+          <article class="trade-card">
+            <span class="trade-num">TRADE 02 / 03 · NSQF LEVEL 4</span>
+            <h3>Fitter</h3>
+            <p>Precision bench fitting, lathe operations, structural fabrication, and mechanical plant maintenance.</p>
+            <div class="tags"><span class="tag">2 Years</span><span class="tag">Machining</span><span class="tag">Fabrication</span></div>
+            <a href="trades.html#fitter" class="card-link">Explore syllabus <span class="arrow">→</span></a>
           </article>
-          <article class="card card--news">
-            <div class="card-body">
-              <div class="meta"><span class="tag">Research</span><time datetime="2026-11-18">Nov 18, 2026</time></div>
-              <h3 class="card-title">Professor Chen Awarded National Science Medal</h3>
-              <p class="card-text">Recognized for groundbreaking contributions to materials science and sustainable manufacturing.</p>
-              <a href="#" class="link-arrow">Read story</a>
-            </div>
+
+          <article class="trade-card">
+            <span class="trade-num">TRADE 03 / 03 · NSQF LEVEL 3</span>
+            <h3>COPA</h3>
+            <p>Computer Operator and Programming Assistant: enterprise IT systems, networking, databases, and web basics.</p>
+            <div class="tags"><span class="tag">1 Year</span><span class="tag">Networking</span><span class="tag">IT Support</span></div>
+            <a href="trades.html#copa" class="card-link">Explore syllabus <span class="arrow">→</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CTA Banner -->
-    <section id="cta" class="cta" aria-labelledby="cta-title">
-      <div class="container cta-inner">
-        <p class="eyebrow eyebrow--gold">Applications Now Open</p>
-        <h2 id="cta-title">Your Future Starts Here. Apply to Westbrook Today.</h2>
-        <p class="cta-text">Spring and Fall 2027 applications are open. Scholarships available for qualified applicants.</p>
-        <div class="btn-group btn-group--center">
-          <a href="#" class="btn btn--gold btn--lg">Start Your Application</a>
-          <a href="#" class="btn btn--outline-light btn--lg">Request Information</a>
+    <!-- PRACTICAL LEARNING -->
+    <section class="section-dark">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Practical learning</span>
+          <h2>We learn with our hands first.</h2>
         </div>
+        <div class="practical">
+          <div class="photo tall" data-caption="Fitting Bench · Bay 02">
+            <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80" alt="Technician working at metal fabrication bench">
+            <svg class="blueprint-svg" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+              <rect x="35" y="45" width="150" height="130" rx="4" stroke="#38BDF8" stroke-width="2"/>
+              <line x1="35" y1="85" x2="185" y2="85" stroke="#F97316" stroke-width="2"/>
+              <circle cx="110" cy="130" r="28" stroke="#FFFFFF" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="photo" data-caption="Electrical Testing · Bay 03" style="min-height: 200px;">
+            <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80" alt="Industrial electrical switchgear panel">
+          </div>
+          <div class="photo" data-caption="CAD & Drawing · Block B" style="min-height: 200px;">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80" alt="Technical engineering blueprint drafting">
+          </div>
+          <div class="practical-copy">
+            <div>
+              <h3>Shop-floor first</h3>
+              <p>Every engineering principle is demonstrated on physical equipment before theory notes are written.</p>
+            </div>
+            <div>
+              <h3>Safety as a habit</h3>
+              <p>PPE compliance, lockout/tagout protocols, and tool inspection are graded in every practical block.</p>
+            </div>
+            <div>
+              <h3>Measured progress</h3>
+              <p>Weekly job cards and tolerance checks track trainee readiness for All India Trade Tests (AITT).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="section-dark" style="padding-top: 0;">
+      <div class="container">
+        <div class="stats">
+          <div class="stat"><div class="stat-num">3</div><div class="stat-label">NCVT-affiliated core trades</div></div>
+          <div class="stat"><div class="stat-num">24</div><div class="stat-label">Dedicated workshop bays</div></div>
+          <div class="stat"><div class="stat-num">70%</div><div class="stat-label">Practical shop-floor hours</div></div>
+          <div class="stat"><div class="stat-num">1,450+</div><div class="stat-label">Certified technicians placed</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY CTA -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <span class="eyebrow" style="color: var(--charcoal);">Get started</span>
+          <h2>Your first tool is one conversation away.</h2>
+          <p>Explore our NCVT trades or reach out to our campus office for guidance and tour bookings.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Contact the institute <span class="arrow">→</span></a>
       </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
-  <footer id="footer" class="site-footer">
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#" class="logo logo--light" aria-label="Westbrook University home">
-            <span class="logo-mark">W</span>
-            <span class="logo-text">Westbrook<small>University</small></span>
+          <a href="index.html" class="brand">
+            <span class="brand-mark">N</span>
+            <span class="brand-text">Nexus ITI</span>
           </a>
-          <p>Inspiring curiosity, cultivating character, and creating leaders since 1894.</p>
-          <ul class="social" aria-label="Social media">
-            <li><a href="#" aria-label="Facebook">Fb</a></li>
-            <li><a href="#" aria-label="X">X</a></li>
-            <li><a href="#" aria-label="Instagram">Ig</a></li>
-            <li><a href="#" aria-label="LinkedIn">In</a></li>
-            <li><a href="#" aria-label="YouTube">Yt</a></li>
+          <p>NCVT-affiliated Industrial Training Institute delivering hands-on trade education since 1998.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="trades.html">Trades</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
           </ul>
         </div>
-
-        <nav class="footer-col" aria-label="Academics">
-          <h3>Academics</h3>
+        <div>
+          <h4>Trades</h4>
           <ul>
-            <li><a href="#">Undergraduate</a></li>
-            <li><a href="#">Graduate</a></li>
-            <li><a href="#">Online Learning</a></li>
-            <li><a href="#">Course Catalog</a></li>
-            <li><a href="#">Library</a></li>
+            <li><a href="trades.html#electrician">Electrician</a></li>
+            <li><a href="trades.html#fitter">Fitter</a></li>
+            <li><a href="trades.html#copa">COPA</a></li>
           </ul>
-        </nav>
-
-        <nav class="footer-col" aria-label="Admissions">
-          <h3>Admissions</h3>
+        </div>
+        <div>
+          <h4>Visit</h4>
           <ul>
-            <li><a href="#">How to Apply</a></li>
-            <li><a href="#">Tuition &amp; Aid</a></li>
-            <li><a href="#">Visit Campus</a></li>
-            <li><a href="#">International</a></li>
-            <li><a href="#">Scholarships</a></li>
+            <li>Plot 14, Industrial Estate Phase II</li>
+            <li>Durgapur, West Bengal 713212</li>
+            <li><a href="tel:+913432548910">+91 343 254 8910</a></li>
           </ul>
-        </nav>
-
-        <div class="footer-col">
-          <h3>Contact</h3>
-          <address>
-            100 University Avenue<br>
-            Westbrook, ST 12345<br>
-            <a href="tel:+15555550123">(555) 555-0123</a><br>
-            <a href="mailto:info@westbrook.edu">info@westbrook.edu</a>
-          </address>
         </div>
       </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Westbrook University. All rights reserved.</p>
-        <ul class="footer-legal">
-          <li><a href="#">Privacy</a></li>
-          <li><a href="#">Accessibility</a></li>
-          <li><a href="#">Terms of Use</a></li>
-        </ul>
+      <div class="footer-base">
+        <span>© 2026 Nexus Industrial Training Institute. All rights reserved.</span>
+        <span>Affiliated to NCVT, DGT · Ministry of Skill Development & Entrepreneurship</span>
       </div>
     </div>
   </footer>
