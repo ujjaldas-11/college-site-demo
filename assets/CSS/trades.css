@@ -1,0 +1,33 @@
+/* =====================================================================
+   trades.css — Styles specific to pages/trades.html
+   (Seat Matrix, Detailed Trade Profiles & Academic Calendar)
+   ===================================================================== */
+
+#seat-matrix .data-table td:first-child {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  color: var(--blue);
+  width: 64px;
+}
+
+#seat-matrix .data-table td:last-child {
+  color: var(--green-dark);
+  white-space: nowrap;
+}
+
+#curriculum article.card {
+  border-top: 4px solid var(--navy);
+  scroll-margin-top: calc(var(--header-h) + 28px);
+}
+
+#curriculum article.card:target {
+  border-color: var(--green);
+  box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.14), var(--shadow);
+}
+
+#calendar .data-table td:nth-child(2) {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  color: var(--blue);
+  white-space: nowrap;
+}

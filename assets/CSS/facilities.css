@@ -1,0 +1,48 @@
+/* =====================================================================
+   facilities.css — Styles specific to pages/facilities.html
+   (Infrastructure Specs, Machinery & Workshop Photo Gallery)
+   ===================================================================== */
+
+#infra-specs .data-table td:last-child {
+  color: var(--navy);
+}
+
+.photo {
+  position: relative;
+  min-height: 240px;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--tint);
+  box-shadow: var(--shadow);
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo.contain-banner {
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+.photo.contain-banner img {
+  object-fit: contain;
+}
+.photo::after {
+  content: attr(data-caption);
+  position: absolute;
+  left: 0.85rem;
+  bottom: 0.85rem;
+  max-width: calc(100% - 1.7rem);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(11, 37, 69, 0.88);
+  color: var(--white);
+  font-size: 0.78rem;
+  line-height: 1.3;
+}
+
+@media (max-width: 600px) {
+  .photo.contain-banner {
+    min-height: 280px !important;
+  }
+}
