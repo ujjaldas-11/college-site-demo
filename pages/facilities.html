@@ -2,31 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Infrastructure, Power &amp; Workshops — Tagore Institute of Art and Education Private ITI</title>
-  <meta name="description" content="DGT infrastructure specifications, workshop floor area, sanctioned electric power supply in KW, machinery & tool inventory, IT lab, library, and gallery.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Campus, Workshops &amp; Infrastructure — Tagore Institute of Art and Education Private ITI</title>
+  <meta name="description" content="Campus building, DGT infrastructure specifications, Electrical & Fitter workshops, COPA computer laboratory, 20 KW 3-phase power supply, technical library, and classrooms.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/global.css">
-  <link rel="stylesheet" href="../assets/css/facilities.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
 </head>
 <body>
 
   <a href="#main" class="skip-link">Skip to content</a>
-  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" tabindex="-1">
 
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div class="top-bar-badges">
-        <span>NCVT MIS Code: <strong>PR19000247</strong></span>
-        <span>DGT Standard Infrastructure &amp; Workshops</span>
+  <!-- TOP ANNOUNCEMENT MARQUEE BAR -->
+  <div class="top-bar" aria-label="Important institute announcements">
+    <div class="container top-marquee-wrap">
+      <span class="top-marquee-badge">
+        <span class="top-marquee-dot" aria-hidden="true"></span>
+        NCVT · PR19000247
+      </span>
+      <div class="top-marquee-viewport">
+        <div class="top-marquee-track">
+          <div class="top-marquee-group">
+            <span>Admissions Open 2026–27: <a href="admissions.html">Electrician, Fitter, COPA, Solar Technician &amp; Housekeeping</a></span>
+            <span>Affiliated to <strong>NCVT / DGT, New Delhi</strong> · WBSCTVESD Counseling &amp; Direct Quota</span>
+            <span>Scholarships: <a href="admissions.html#scholarships">SVMCM, Oasis (SC/ST/OBC), NSP &amp; Aikyashree Verification Support</a></span>
+            <span><a href="student-corner.html#placement">NAPS Apprenticeship &amp; Placement Cell Active</a> · 70%+ Hands-On Practicals</span>
+            <span>Campus: Daranda, Bolpur, Birbhum – 731236 · <a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a></span>
+          </div>
+          <div class="top-marquee-group" aria-hidden="true">
+            <span>Admissions Open 2026–27: <a href="admissions.html" tabindex="-1">Electrician, Fitter, COPA, Solar Technician &amp; Housekeeping</a></span>
+            <span>Affiliated to <strong>NCVT / DGT, New Delhi</strong> · WBSCTVESD Counseling &amp; Direct Quota</span>
+            <span>Scholarships: <a href="admissions.html#scholarships" tabindex="-1">SVMCM, Oasis (SC/ST/OBC), NSP &amp; Aikyashree Verification Support</a></span>
+            <span><a href="student-corner.html#placement" tabindex="-1">NAPS Apprenticeship &amp; Placement Cell Active</a> · 70%+ Hands-On Practicals</span>
+            <span>Campus: Daranda, Bolpur, Birbhum – 731236 · <a href="mailto:tagoreitiprincipal@gmail.com" tabindex="-1">tagoreitiprincipal@gmail.com</a></span>
+          </div>
+        </div>
       </div>
-      <div class="top-bar-links">
-        <a href="#infra-specs">Area &amp; Power Specs</a>
-        <a href="#machinery">Machinery &amp; Tools</a>
-        <a href="#gallery">Campus Gallery</a>
-      </div>
+      <button type="button" class="top-marquee-toggle" data-marquee-toggle aria-label="Pause announcement ticker">Pause</button>
     </div>
   </div>
 
@@ -34,17 +48,58 @@
     <div class="container nav-wrap">
       <a href="../index.html" class="brand">
         <span class="brand-logo-wrap"><img src="../assets/images/brand/logo.png" alt="Tagore Institute Logo"></span>
-        <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · NCVT MIS: PR19000247</small></span>
       </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
-        <a href="about.html">About &amp; Disclosures</a>
-        <a href="trades.html">Trades &amp; Seat Matrix</a>
-        <a href="facilities.html" aria-current="page">Infrastructure</a>
-        <a href="contact.html">Contact</a>
-        <a href="admissions.html" class="nav-cta">Admissions</a>
+
+      <button type="button" class="menu-button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="menu-about">
+              About Us
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-about" class="dropdown-menu" hidden>
+              <li><a href="about.html#profile">College Profile</a></li>
+              <li><a href="about.html#history">History &amp; Trust</a></li>
+              <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+              <li><a href="about.html#principal-message">Principal's Message</a></li>
+              <li><a href="about.html#disclosures">DGT Disclosures</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="menu-academics">
+              Academics
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-academics" class="dropdown-menu" hidden>
+              <li><a href="trades.html">Trades / Courses</a></li>
+              <li><a href="faculty.html">Faculty &amp; Staff</a></li>
+              <li><a href="admissions.html">Admission</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn is-active" aria-expanded="false" aria-controls="menu-campus">
+              Campus
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-campus" class="dropdown-menu" hidden>
+              <li><a href="facilities.html#infra-specs" aria-current="page">Infrastructure</a></li>
+              <li><a href="facilities.html#labs">Laboratories</a></li>
+              <li><a href="facilities.html#workshops">Workshops</a></li>
+              <li><a href="facilities.html#library">Library &amp; Classrooms</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="notices.html" class="nav-link">Notices</a></li>
+          <li class="nav-item"><a href="student-corner.html" class="nav-link">Student Corner</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-item"><a href="admissions.html#apply" class="nav-cta-btn">Apply Now</a></li>
+        </ul>
       </nav>
-      <label for="nav-toggle" class="menu-button" aria-label="Toggle menu"><span></span><span></span><span></span></label>
     </div>
   </header>
 
@@ -52,21 +107,52 @@
 
     <header class="page-hero">
       <div class="container">
-        <p class="crumbs"><a href="../index.html">Home</a> / Infrastructure &amp; Facilities</p>
+        <p class="crumbs"><a href="../index.html">Home</a> / Campus &amp; Infrastructure</p>
         <span class="eyebrow">DGT Space, Power &amp; Equipment Norms</span>
-        <h1>Workshops, Power Supply, Laboratories &amp; Campus Facilities.</h1>
+        <h1>Campus Building, Workshops, Laboratories &amp; Library.</h1>
         <p class="lead">
-          Equipped in compliance with Directorate General of Training (DGT) square-meter space norms, sanctioned 3-phase power load, and NIMI tool lists.
+          Purpose-built technical campus in Daranda, Birbhum compliant with Directorate General of Training (DGT) space norms, 3-phase power load, and NIMI tool requirements.
         </p>
       </div>
     </header>
 
-    <!-- 1. INFRASTRUCTURE AREA & ELECTRIC POWER SUPPLY -->
-    <section id="infra-specs">
+    <div class="subnav-strip">
+      <div class="container subnav-links">
+        <a href="#campus-building">Main Building</a>
+        <a href="#infra-specs">Area &amp; Power Specs</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#labs">Computer &amp; Solar Labs</a>
+        <a href="#library">Library &amp; Classrooms</a>
+        <a href="#amenities">Student Amenities</a>
+      </div>
+    </div>
+
+    <!-- 1. MAIN CAMPUS BUILDING -->
+    <section id="campus-building" class="section-white">
+      <div class="container split-feature">
+        <div class="feature-media reveal-item">
+          <img src="../assets/images/campus/campus-1.jpg" alt="Main college building of Tagore Institute of Art and Education Private ITI">
+        </div>
+        <div>
+          <span class="eyebrow">Campus Overview</span>
+          <h2>Spacious, accessible academic &amp; workshop complex.</h2>
+          <p>
+            Situated along Santiniketan – Illambazar Road at Banavilla, Daranda, our campus brings theory classrooms, engineering workshops, IT labs, administrative offices, and green open spaces together in a calm, distraction-free learning environment.
+          </p>
+          <p>
+            The campus operates with a dedicated <strong>20 KW 3-phase WBSEDCL power connection</strong> supported by a silent DG backup generator, CCTV surveillance, fire-safety systems, and purified RO drinking water.
+          </p>
+          <a href="gallery.html" class="btn btn-navy btn-sm">Browse Campus Gallery <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INFRASTRUCTURE AREA & ELECTRIC POWER SUPPLY -->
+    <section id="infra-specs" class="section-tinted">
       <div class="container">
         <div class="section-head split">
           <div>
-            <span class="eyebrow">Mandatory DGT Disclosure · Space &amp; Power</span>
+            <span class="eyebrow">Mandatory DGT Disclosure</span>
             <h2>Infrastructure Floor Area &amp; Electric Power Supply.</h2>
           </div>
           <p class="lead">Built-up workshop dimensions and sanctioned electrical load verified for engineering trade operations.</p>
@@ -118,57 +204,133 @@
       </div>
     </section>
 
-    <!-- 2. MACHINERY, TOOLS & CAMPUS FACILITIES -->
-    <section id="machinery" class="section-tinted">
+    <!-- 3. WORKSHOPS & LABORATORIES -->
+    <section id="workshops" class="section-white">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Equipment &amp; Student Amenities</span>
-          <h2>Trade-Wise Machinery, IT Lab &amp; Campus Facilities.</h2>
+          <span class="eyebrow">Hands-On Training Bays</span>
+          <h2>Electrical, Mechanical &amp; Renewable Energy Workshops.</h2>
         </div>
 
-        <div class="auto-grid-3">
-          <article class="card">
-            <span class="badge" style="align-self:flex-start; margin-bottom:0.6rem;">Electrician Workshop</span>
-            <h3>Major Machinery &amp; Test Equipment</h3>
-            <p>AC/DC Motor-Generator sets, 3-phase squirrel cage &amp; slip-ring motors, step-down/step-up transformers, digital multimeters, megger insulation testers, earth testers, and industrial control panels.</p>
+        <article class="facility-feature reveal-item">
+          <div class="facility-img">
+            <img src="../assets/images/campus/campus-2.jpg" alt="Electrical workshop with AC/DC motors, transformers and wiring panels" loading="lazy">
+          </div>
+          <div>
+            <span class="badge" style="margin-bottom:0.65rem;">100+ Sq. Meters · 20 KW 3-Phase Load</span>
+            <h3>Electrical Workshop &amp; Machine Bay</h3>
+            <p>
+              Equipped with AC/DC Motor-Generator sets, 3-phase squirrel-cage &amp; slip-ring induction motors, step-down/step-up transformers, industrial starter control panels, digital multimeters, megger insulation testers, and earth testers for live fault-finding and wiring practice.
+            </p>
+          </div>
+        </article>
+
+        <article class="facility-feature reverse reveal-item">
+          <div class="facility-img">
+            <img src="../assets/images/campus/fitter-workshop.jpg" alt="Mechanical and Fitter workshop with bench vises, lathes and precision tools" loading="lazy">
+          </div>
+          <div>
+            <span class="badge gold" style="margin-bottom:0.65rem;">Engineering Workshop</span>
+            <h3>Mechanical / Fitter Workshop</h3>
+            <p>
+              Features heavy-duty bench fitting stations with vises, centre lathe machines, drilling &amp; grinding equipment, welding bay, sheet-metal tools, and precision metrology kits (Vernier calipers, micrometers, surface plates, and dial indicators).
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. LABORATORIES (COPA & SOLAR) -->
+    <section id="labs" class="section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Specialized Laboratories</span>
+          <h2>IT Computer Laboratory &amp; Solar PV Training Lab.</h2>
+        </div>
+
+        <article class="facility-feature reveal-item">
+          <div class="facility-img">
+            <img src="../assets/images/campus/campus-3.jpg" alt="Air-conditioned COPA Computer Laboratory with desktop workstations" loading="lazy">
+          </div>
+          <div>
+            <span class="badge blue" style="margin-bottom:0.65rem;">75+ Sq. Meters · 1:1 PC Ratio</span>
+            <h3>COPA Computer Laboratory</h3>
+            <p>
+              Air-conditioned IT laboratory housing 25+ modern desktop computers (1:1 trainee-to-workstation ratio), high-speed broadband LAN networking, laser printers, scanners, projection display, and software tools for programming, databases, and Bharat Skills CBT mock exams.
+            </p>
+          </div>
+        </article>
+
+        <article class="facility-feature reverse reveal-item">
+          <div class="facility-img">
+            <img src="../assets/images/campus/solar-lab.jpg" alt="Solar Technician rooftop PV array and testing laboratory" loading="lazy">
+          </div>
+          <div>
+            <span class="badge green" style="margin-bottom:0.65rem;">Green Energy Training</span>
+            <h3>Solar PV &amp; Inverter Laboratory</h3>
+            <p>
+              Hands-on solar photovoltaic training rigs, rooftop mounting structures, MPPT/PWM charge controllers, on-grid &amp; off-grid solar inverters, deep-cycle battery banks, and safety PPE gear for field-ready solar installation training.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. LIBRARY & CLASSROOMS -->
+    <section id="library" class="section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Academic Spaces</span>
+          <h2>Technical Library, Smart Classrooms &amp; Drawing Hall.</h2>
+        </div>
+
+        <div class="auto-grid-2">
+          <article class="card reveal-item" style="padding:0; overflow:hidden;">
+            <div class="facility-img" style="border:0; border-radius:0; border-bottom:1px solid var(--line);">
+              <img src="../assets/images/campus/library.jpg" alt="Technical Library with NIMI trade books and reading hall" loading="lazy">
+            </div>
+            <div style="padding:1.4rem;">
+              <span class="badge" style="margin-bottom:0.5rem;">500+ Volumes</span>
+              <h3>Technical Library &amp; Reading Hall</h3>
+              <p>Stocked with official NIMI trade theory &amp; practical manuals, engineering reference titles, trade journals, and DGT AITT question bank guides for quiet study.</p>
+            </div>
           </article>
 
-          <article class="card">
-            <span class="badge blue" style="align-self:flex-start; margin-bottom:0.6rem;">COPA IT Laboratory</span>
-            <h3>Workstations &amp; Networking</h3>
-            <p>25+ modern desktop computers (1:1 trainee-to-PC ratio), high-speed broadband LAN, laser printers, scanners, projection display, and licensed/open-source development suites.</p>
-          </article>
-
-          <article class="card">
-            <span class="badge amber" style="align-self:flex-start; margin-bottom:0.6rem;">Student Welfare</span>
-            <h3>Hostel, Canteen &amp; Safety</h3>
-            <p>Separate boys' &amp; girls' hostel assistance near Bolpur, hygienic campus canteen, purified RO drinking water, CCTV surveillance, fire extinguishers, and first-aid medical room.</p>
+          <article class="card reveal-item" style="padding:0; overflow:hidden;">
+            <div class="facility-img" style="border:0; border-radius:0; border-bottom:1px solid var(--line);">
+              <img src="../assets/images/campus/classroom.jpg" alt="Well-ventilated theory classroom and engineering drawing hall" loading="lazy">
+            </div>
+            <div style="padding:1.4rem;">
+              <span class="badge blue" style="margin-bottom:0.5rem;">Drafting &amp; Theory</span>
+              <h3>Classrooms &amp; Engineering Drawing Hall</h3>
+              <p>Bright, well-ventilated classrooms equipped for Trade Theory, Workshop Calculation &amp; Science, Employability Skills, and Engineering Drawing drafting boards.</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 3. PHOTO GALLERY -->
-    <section id="gallery">
+    <!-- 6. STUDENT AMENITIES & WELFARE -->
+    <section id="amenities" class="section-tinted">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Campus &amp; Workshop Gallery</span>
-          <h2>Practical Training in Action.</h2>
+          <span class="eyebrow">Student Welfare &amp; Campus Safety</span>
+          <h2>Additional Campus Facilities.</h2>
         </div>
 
-        <div class="auto-grid-2">
-          <div class="photo contain-banner" data-caption="Technical & Vocational Excellence · Main Workshop" style="min-height:360px;">
-            <img src="../assets/images/slides/slide-1.png" alt="Main workshop floor with electrical panels and benches">
-          </div>
-          <div class="photo contain-banner" data-caption="Electrician Lab · Live Control Panel Wiring" style="min-height:360px;">
-            <img src="../assets/images/slides/slide-4.png" alt="Electrician trainees wiring industrial panels">
-          </div>
-          <div class="photo contain-banner" data-caption="Hands-On Practical Training Sessions" style="min-height:360px;">
-            <img src="../assets/images/slides/slide-3.png" alt="Students practicing electrical and mechanical assembly">
-          </div>
-          <div class="photo contain-banner" data-caption="Precision Metrology & Engineering Drawing" style="min-height:360px;">
-            <img src="../assets/images/slides/slide-2.png" alt="Vernier caliper, multimeters, and engineering drawing">
-          </div>
+        <div class="auto-grid-3">
+          <article class="card">
+            <h3>Hostel &amp; Accommodation Assistance</h3>
+            <p>Guidance for safe, separate boys' and girls' hostel / PG accommodation near Daranda and Bolpur for outstation trainees.</p>
+          </article>
+          <article class="card">
+            <h3>Canteen &amp; RO Drinking Water</h3>
+            <p>Hygienic campus canteen facility alongside purified RO drinking water stations across workshop and academic blocks.</p>
+          </article>
+          <article class="card">
+            <h3>Campus Safety &amp; First Aid</h3>
+            <p>CCTV surveillance, fire extinguishers in all workshops, workshop PPE protocols, and an on-campus first-aid medical room.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -181,43 +343,55 @@
         <div class="footer-brand">
           <a href="../index.html" class="brand">
             <span class="brand-logo-wrap"><img src="../assets/images/brand/logo.png" alt="Tagore Institute Logo"></span>
-            <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · MIS Code: PR19000247</small></span>
+            <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · NCVT MIS: PR19000247</small></span>
           </a>
-          <p>Managed by Acharya Jagadish Chandra Bose Foundation. Affiliated to NCVT, Directorate General of Training (DGT), New Delhi.</p>
+          <p>Managed by Acharya Jagadish Chandra Bose Foundation. Affiliated to NCVT, Directorate General of Training (DGT), New Delhi, offering 5 skill-oriented CTS trades in Birbhum.</p>
         </div>
         <div>
-          <h4>Mandatory Disclosures</h4>
+          <h4>Quick Links</h4>
           <ul>
-            <li><a href="about.html#disclosures">Affiliation &amp; MIS Code</a></li>
-            <li><a href="about.html#trust">Managing Trust &amp; Committee</a></li>
-            <li><a href="trades.html#seat-matrix">Trade &amp; Seat Matrix</a></li>
-            <li><a href="facilities.html#infra-specs">Infrastructure &amp; Power Load</a></li>
+            <li><a href="about.html">About Us &amp; Disclosures</a></li>
+            <li><a href="trades.html">Trades &amp; Seat Matrix</a></li>
+            <li><a href="faculty.html">Faculty &amp; Staff</a></li>
+            <li><a href="facilities.html">Campus &amp; Infrastructure</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
           </ul>
         </div>
         <div>
-          <h4>Admissions &amp; Student Info</h4>
+          <h4>Academics &amp; Students</h4>
           <ul>
-            <li><a href="admissions.html#process">Admission Process</a></li>
-            <li><a href="admissions.html#fees">Fee Structure</a></li>
-            <li><a href="admissions.html#scholarships">SVMCM &amp; Oasis Scholarships</a></li>
+            <li><a href="admissions.html">Admissions &amp; Fees</a></li>
+            <li><a href="notices.html">Notices &amp; Circulars</a></li>
+            <li><a href="student-corner.html">Student Corner</a></li>
+            <li><a href="student-corner.html#calendar">Academic Calendar</a></li>
             <li><a href="contact.html#grievance">Anti-Ragging &amp; Grievance</a></li>
           </ul>
         </div>
         <div>
-          <h4>Campus Address</h4>
+          <h4>Contact Us</h4>
           <ul>
-            <li>Santiniketan – Illambazar Road</li>
-            <li>Banavilla, Daranda, Bolpur, Birbhum – 731236</li>
-            <li><a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a></li>
+            <li>
+              <span class="footer-contact-label">Address</span>
+              Santiniketan – Illambazar Road, Vill: Banavilla, P.O.: Daranda, Bolpur, Birbhum – 731236, WB
+            </li>
+            <li>
+              <span class="footer-contact-label">Email</span>
+              <a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a>
+            </li>
+            <li>
+              <span class="footer-contact-label">Phone &amp; Hours</span>
+              +91 [Update Official Campus Phone] (Mon–Sat, 9:30 AM – 5:00 PM)
+            </li>
           </ul>
         </div>
       </div>
       <div class="footer-base">
         <span>© 2026 Tagore Institute of Art and Education Private ITI (MIS: PR19000247). All rights reserved.</span>
-        <span>Managed by Acharya Jagadish Chandra Bose Foundation</span>
+        <span>Managed by Acharya Jagadish Chandra Bose Foundation · Affiliated to NCVT, New Delhi</span>
       </div>
     </div>
   </footer>
 
+  <script defer src="../assets/js/main.js"></script>
 </body>
 </html>

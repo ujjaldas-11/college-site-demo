@@ -2,31 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Trades, Seat Matrix &amp; Syllabus — Tagore Institute of Art and Education Private ITI</title>
   <meta name="description" content="NCVT approved trade and seat matrix for Electrician, Fitter, COPA, Solar Technician (Electrical), and Housekeeping at Tagore Private ITI (PR19000247).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/global.css">
-  <link rel="stylesheet" href="../assets/css/trades.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
 </head>
 <body>
 
   <a href="#main" class="skip-link">Skip to content</a>
-  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" tabindex="-1">
 
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div class="top-bar-badges">
-        <span>NCVT MIS Code: <strong>PR19000247</strong></span>
-        <span>Scheme: <strong>Craftsman Training Scheme (CTS)</strong></span>
+  <!-- TOP ANNOUNCEMENT MARQUEE BAR -->
+  <div class="top-bar" aria-label="Important institute announcements">
+    <div class="container top-marquee-wrap">
+      <span class="top-marquee-badge">
+        <span class="top-marquee-dot" aria-hidden="true"></span>
+        NCVT · PR19000247
+      </span>
+      <div class="top-marquee-viewport">
+        <div class="top-marquee-track">
+          <div class="top-marquee-group">
+            <span>Admissions Open 2026–27: <a href="admissions.html">Electrician, Fitter, COPA, Solar Technician &amp; Housekeeping</a></span>
+            <span>Affiliated to <strong>NCVT / DGT, New Delhi</strong> · WBSCTVESD Counseling &amp; Direct Quota</span>
+            <span>Scholarships: <a href="admissions.html#scholarships">SVMCM, Oasis (SC/ST/OBC), NSP &amp; Aikyashree Verification Support</a></span>
+            <span><a href="student-corner.html#placement">NAPS Apprenticeship &amp; Placement Cell Active</a> · 70%+ Hands-On Practicals</span>
+            <span>Campus: Daranda, Bolpur, Birbhum – 731236 · <a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a></span>
+          </div>
+          <div class="top-marquee-group" aria-hidden="true">
+            <span>Admissions Open 2026–27: <a href="admissions.html" tabindex="-1">Electrician, Fitter, COPA, Solar Technician &amp; Housekeeping</a></span>
+            <span>Affiliated to <strong>NCVT / DGT, New Delhi</strong> · WBSCTVESD Counseling &amp; Direct Quota</span>
+            <span>Scholarships: <a href="admissions.html#scholarships" tabindex="-1">SVMCM, Oasis (SC/ST/OBC), NSP &amp; Aikyashree Verification Support</a></span>
+            <span><a href="student-corner.html#placement" tabindex="-1">NAPS Apprenticeship &amp; Placement Cell Active</a> · 70%+ Hands-On Practicals</span>
+            <span>Campus: Daranda, Bolpur, Birbhum – 731236 · <a href="mailto:tagoreitiprincipal@gmail.com" tabindex="-1">tagoreitiprincipal@gmail.com</a></span>
+          </div>
+        </div>
       </div>
-      <div class="top-bar-links">
-        <a href="#seat-matrix">Seat Matrix</a>
-        <a href="#curriculum">All 5 Trade Profiles</a>
-        <a href="#calendar">Academic Calendar</a>
-      </div>
+      <button type="button" class="top-marquee-toggle" data-marquee-toggle aria-label="Pause announcement ticker">Pause</button>
     </div>
   </div>
 
@@ -34,17 +48,58 @@
     <div class="container nav-wrap">
       <a href="../index.html" class="brand">
         <span class="brand-logo-wrap"><img src="../assets/images/brand/logo.png" alt="Tagore Institute Logo"></span>
-        <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · NCVT MIS: PR19000247</small></span>
       </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
-        <a href="about.html">About &amp; Disclosures</a>
-        <a href="trades.html" aria-current="page">Trades &amp; Seat Matrix</a>
-        <a href="facilities.html">Infrastructure</a>
-        <a href="contact.html">Contact</a>
-        <a href="admissions.html" class="nav-cta">Admissions</a>
+
+      <button type="button" class="menu-button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="menu-about">
+              About Us
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-about" class="dropdown-menu" hidden>
+              <li><a href="about.html#profile">College Profile</a></li>
+              <li><a href="about.html#history">History &amp; Trust</a></li>
+              <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+              <li><a href="about.html#principal-message">Principal's Message</a></li>
+              <li><a href="about.html#disclosures">DGT Disclosures</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn is-active" aria-expanded="false" aria-controls="menu-academics">
+              Academics
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-academics" class="dropdown-menu" hidden>
+              <li><a href="trades.html" aria-current="page">Trades / Courses</a></li>
+              <li><a href="faculty.html">Faculty &amp; Staff</a></li>
+              <li><a href="admissions.html">Admission</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="menu-campus">
+              Campus
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-campus" class="dropdown-menu" hidden>
+              <li><a href="facilities.html#infra-specs">Infrastructure</a></li>
+              <li><a href="facilities.html#labs">Laboratories</a></li>
+              <li><a href="facilities.html#workshops">Workshops</a></li>
+              <li><a href="facilities.html#library">Library &amp; Classrooms</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="notices.html" class="nav-link">Notices</a></li>
+          <li class="nav-item"><a href="student-corner.html" class="nav-link">Student Corner</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-item"><a href="admissions.html#apply" class="nav-cta-btn">Apply Now</a></li>
+        </ul>
       </nav>
-      <label for="nav-toggle" class="menu-button" aria-label="Toggle menu"><span></span><span></span><span></span></label>
     </div>
   </header>
 
@@ -52,21 +107,35 @@
 
     <header class="page-hero">
       <div class="container">
-        <p class="crumbs"><a href="../index.html">Home</a> / Trades &amp; Seat Matrix</p>
+        <p class="crumbs"><a href="../index.html">Home</a> / Academics / Trades &amp; Courses</p>
         <span class="eyebrow">NCVT / DGT Approved Programmes</span>
-        <h1>All Trades, Sanctioned Intake &amp; NSQF Curriculum.</h1>
+        <h1>Approved Trades, Sanctioned Intake &amp; NSQF Training Details.</h1>
         <p class="lead">
-          Comprehensive vocational training across 5 industry-demanded NCVT trades—combining intensive workshop hours with Engineering Drawing, Workshop Calculation, and Employability Skills.
+          Five DGT-recognized Craftsman Training Scheme (CTS) programmes combining intensive workshop practice with Engineering Drawing, Workshop Calculation, and Employability Skills.
         </p>
       </div>
     </header>
 
+    <div class="subnav-strip">
+      <div class="container subnav-links">
+        <a href="#seat-matrix">Seat Matrix (172 Seats)</a>
+        <a href="#electrician">01. Electrician</a>
+        <a href="#fitter">02. Fitter</a>
+        <a href="#copa">03. COPA</a>
+        <a href="#solar">04. Solar Technician</a>
+        <a href="#housekeeping">05. Housekeeping</a>
+      </div>
+    </div>
+
     <!-- 1. APPROVED TRADE & SEAT MATRIX -->
-    <section id="seat-matrix">
+    <section id="seat-matrix" class="section-white">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Mandatory DGT Disclosure · Seat Matrix</span>
-          <h2>Trade &amp; Sanctioned Intake Matrix.</h2>
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">Mandatory DGT Disclosure</span>
+            <h2>Trade &amp; Sanctioned Intake Matrix.</h2>
+          </div>
+          <p class="lead">Shift Timings: 9:30 AM – 5:00 PM · Seat allotment follows WBSCTVESD counseling &amp; Direct Quota norms.</p>
         </div>
 
         <div class="table-wrap">
@@ -131,186 +200,184 @@
             </tbody>
           </table>
         </div>
-        <p style="font-size:0.86rem; color:var(--muted); margin-top:0.75rem;">
-          * Shift Timings: 9:30 AM – 5:00 PM. Seat allotment follows West Bengal State Council (WBSCTVESD) counseling and Direct Management Quota rules.
-        </p>
       </div>
     </section>
 
-    <!-- 2. ALL 5 DETAILED TRADE PROFILES -->
+    <!-- 2. DETAILED TRADE PROFILES -->
     <section id="curriculum" class="section-tinted">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Curriculum &amp; Syllabus</span>
-          <h2>Detailed Trade Profiles (All 5 Trades).</h2>
+          <span class="eyebrow">Detailed Trade Profiles</span>
+          <h2>Course Details, Eligibility, Training &amp; Career Pathways.</h2>
         </div>
 
         <div class="auto-grid-2">
           <!-- 01. Electrician -->
-          <article id="electrician" class="card">
-            <span class="badge" style="align-self:flex-start; margin-bottom:0.75rem;">2 Years · Engineering Trade · NSQF Level 4</span>
+          <article id="electrician" class="card trade-detail-card">
+            <span class="badge" style="align-self:flex-start; margin-bottom:0.6rem;">Engineering Trade · NCVT Code 231</span>
             <h3>01. Electrician</h3>
-            <p><strong>Qualification:</strong> Passed Class 10th (Madhyamik) with Science &amp; Mathematics.</p>
-            <p><strong>Age Limit:</strong> Minimum 14 years as on 1st August of admission year.</p>
-            <h4 style="margin-top:0.65rem;">Key Workshop &amp; Lab Modules:</h4>
-            <ul style="color:var(--muted); padding-left:1.2rem; margin-bottom:1.25rem;">
+            <p>Comprehensive training in electrical installation, machine maintenance, transformer winding, and industrial power panel wiring.</p>
+            <div class="trade-meta-strip">
+              <div><span>Duration</span><strong>2 Years</strong></div>
+              <div><span>Intake</span><strong>40 Seats (2 Units)</strong></div>
+              <div><span>NSQF</span><strong>Level 4</strong></div>
+              <div><span>Eligibility</span><strong>10th (Sci &amp; Math), Age 14+</strong></div>
+            </div>
+            <h4>Key Workshop &amp; Lab Modules</h4>
+            <ul>
               <li>Domestic, commercial &amp; industrial concealed conduit wiring</li>
               <li>DC generators, single-phase &amp; 3-phase AC motors, and transformer winding</li>
               <li>Digital multimeters, megger insulation testing, earthing &amp; MCB/RCCB panels</li>
               <li>Inverter, UPS, battery maintenance &amp; industrial motor starter controls</li>
             </ul>
-            <div style="margin-top:auto; display:flex; gap:0.65rem; flex-wrap:wrap;">
-              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus PDF</a>
-              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Electrician →</a>
+            <h4>Career Opportunities</h4>
+            <div class="career-pills">
+              <span>Industrial Electrician</span>
+              <span>Electrical Contractor / Technician</span>
+              <span>Power Distribution &amp; Maintenance</span>
+              <span>NAPS Apprenticeship</span>
+            </div>
+            <div class="card-foot">
+              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus (Bharat Skills)</a>
+              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Electrician <span class="arrow">→</span></a>
             </div>
           </article>
 
           <!-- 02. Fitter -->
-          <article id="fitter" class="card">
-            <span class="badge" style="align-self:flex-start; margin-bottom:0.75rem;">2 Years · Engineering Trade · NSQF Level 4</span>
+          <article id="fitter" class="card trade-detail-card">
+            <span class="badge" style="align-self:flex-start; margin-bottom:0.6rem;">Engineering Trade · NCVT Code 227</span>
             <h3>02. Fitter</h3>
-            <p><strong>Qualification:</strong> Passed Class 10th (Madhyamik) with Science &amp; Mathematics.</p>
-            <p><strong>Age Limit:</strong> Minimum 14 years as on 1st August of admission year.</p>
-            <h4 style="margin-top:0.65rem;">Key Workshop &amp; Lab Modules:</h4>
-            <ul style="color:var(--muted); padding-left:1.2rem; margin-bottom:1.25rem;">
+            <p>Precision mechanical bench fitting, metrology, machining, and plant assembly for manufacturing and industrial workshops.</p>
+            <div class="trade-meta-strip">
+              <div><span>Duration</span><strong>2 Years</strong></div>
+              <div><span>Intake</span><strong>40 Seats (2 Units)</strong></div>
+              <div><span>NSQF</span><strong>Level 4</strong></div>
+              <div><span>Eligibility</span><strong>10th (Sci &amp; Math), Age 14+</strong></div>
+            </div>
+            <h4>Key Workshop &amp; Lab Modules</h4>
+            <ul>
               <li>Precision bench fitting, filing, sawing, drilling, tapping &amp; die threading</li>
               <li>High-accuracy metrology using Vernier calipers, micrometers &amp; dial gauges</li>
               <li>Centre lathe operations, sheet metal work, gas/arc welding &amp; pipe fitting</li>
               <li>Industrial machine assembly, preventive maintenance, hydraulics &amp; pneumatics</li>
             </ul>
-            <div style="margin-top:auto; display:flex; gap:0.65rem; flex-wrap:wrap;">
-              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus PDF</a>
-              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Fitter →</a>
+            <h4>Career Opportunities</h4>
+            <div class="career-pills">
+              <span>Mechanical Fitter</span>
+              <span>Plant Maintenance Technician</span>
+              <span>Lathe &amp; Assembly Operator</span>
+              <span>NAPS Apprenticeship</span>
+            </div>
+            <div class="card-foot">
+              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus (Bharat Skills)</a>
+              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Fitter <span class="arrow">→</span></a>
             </div>
           </article>
 
           <!-- 03. COPA -->
-          <article id="copa" class="card">
-            <span class="badge blue" style="align-self:flex-start; margin-bottom:0.75rem;">1 Year · IT &amp; Software Trade · NSQF Level 3</span>
+          <article id="copa" class="card trade-detail-card">
+            <span class="badge blue" style="align-self:flex-start; margin-bottom:0.6rem;">IT &amp; Software · NCVT Code 242</span>
             <h3>03. Computer Operator &amp; Programming Assistant (COPA)</h3>
-            <p><strong>Qualification:</strong> Passed Class 10th (Madhyamik) examination.</p>
-            <p><strong>Age Limit:</strong> Minimum 14 years as on 1st August of admission year.</p>
-            <h4 style="margin-top:0.65rem;">Key Computer Lab Modules:</h4>
-            <ul style="color:var(--muted); padding-left:1.2rem; margin-bottom:1.25rem;">
+            <p>Hands-on computing programme covering hardware diagnostics, office productivity, networking, databases, and web fundamentals.</p>
+            <div class="trade-meta-strip">
+              <div><span>Duration</span><strong>1 Year</strong></div>
+              <div><span>Intake</span><strong>48 Seats (2 Units)</strong></div>
+              <div><span>NSQF</span><strong>Level 3</strong></div>
+              <div><span>Eligibility</span><strong>10th Pass, Age 14+</strong></div>
+            </div>
+            <h4>Key Computer Lab Modules</h4>
+            <ul>
               <li>PC hardware assembly, Windows &amp; Linux OS installation, and diagnostics</li>
               <li>Office automation suites (Word processing, Spreadsheets, Presentations)</li>
               <li>LAN networking, internet configuration, cloud tools &amp; cyber security</li>
               <li>SQL database management, HTML5/CSS3/JavaScript web design &amp; Python basics</li>
             </ul>
-            <div style="margin-top:auto; display:flex; gap:0.65rem; flex-wrap:wrap;">
-              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus PDF</a>
-              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for COPA →</a>
+            <h4>Career Opportunities</h4>
+            <div class="career-pills">
+              <span>Computer Operator</span>
+              <span>IT Office &amp; Data Assistant</span>
+              <span>Lab / Network Support</span>
+              <span>Junior Web Assistant</span>
+            </div>
+            <div class="card-foot">
+              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus (Bharat Skills)</a>
+              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for COPA <span class="arrow">→</span></a>
             </div>
           </article>
 
-          <!-- 04. Solar Technician (Electrical) -->
-          <article id="solar" class="card">
-            <span class="badge amber" style="align-self:flex-start; margin-bottom:0.75rem;">1 Year · Renewable Energy · NSQF Level 3.5</span>
+          <!-- 04. Solar Technician -->
+          <article id="solar" class="card trade-detail-card">
+            <span class="badge gold" style="align-self:flex-start; margin-bottom:0.6rem;">Green Energy · NCVT Code 315</span>
             <h3>04. Solar Technician (Electrical)</h3>
-            <p><strong>Qualification:</strong> Passed Class 10th (Madhyamik) with Science &amp; Mathematics.</p>
-            <p><strong>Age Limit:</strong> Minimum 14 years as on 1st August of admission year.</p>
-            <h4 style="margin-top:0.65rem;">Key Solar Lab &amp; Rooftop Modules:</h4>
-            <ul style="color:var(--muted); padding-left:1.2rem; margin-bottom:1.25rem;">
+            <p>Focused renewable-energy training on solar photovoltaic systems, array mounting, inverter integration, and solar pump maintenance.</p>
+            <div class="trade-meta-strip">
+              <div><span>Duration</span><strong>1 Year</strong></div>
+              <div><span>Intake</span><strong>20 Seats (1 Unit)</strong></div>
+              <div><span>NSQF</span><strong>Level 3.5</strong></div>
+              <div><span>Eligibility</span><strong>10th (Sci &amp; Math), Age 14+</strong></div>
+            </div>
+            <h4>Key Solar Lab &amp; Rooftop Modules</h4>
+            <ul>
               <li>Solar radiation measurement, site survey, tilt-angle &amp; shadow analysis</li>
               <li>Photovoltaic (PV) module series/parallel array wiring &amp; structure mounting</li>
               <li>On-grid, off-grid &amp; hybrid solar inverters, charge controllers &amp; battery banks</li>
               <li>Solar water pumping systems, net-metering, earthing &amp; preventive maintenance</li>
             </ul>
-            <div style="margin-top:auto; display:flex; gap:0.65rem; flex-wrap:wrap;">
-              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus PDF</a>
-              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Solar Tech →</a>
+            <h4>Career Opportunities</h4>
+            <div class="career-pills">
+              <span>Solar PV Installer</span>
+              <span>Solar EPC Field Technician</span>
+              <span>Inverter &amp; Battery Maintenance</span>
+            </div>
+            <div class="card-foot">
+              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus (Bharat Skills)</a>
+              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Solar Tech <span class="arrow">→</span></a>
             </div>
           </article>
 
           <!-- 05. Housekeeping -->
-          <article id="housekeeping" class="card">
-            <span class="badge" style="align-self:flex-start; margin-bottom:0.75rem;">1 Year · Hospitality &amp; Facility Mgmt · NSQF Level 3</span>
+          <article id="housekeeping" class="card trade-detail-card">
+            <span class="badge green" style="align-self:flex-start; margin-bottom:0.6rem;">Hospitality &amp; Services · NCVT Code 261</span>
             <h3>05. Housekeeping</h3>
-            <p><strong>Qualification:</strong> Passed Class 10th (Madhyamik) examination.</p>
-            <p><strong>Age Limit:</strong> Minimum 14 years as on 1st August of admission year.</p>
-            <h4 style="margin-top:0.65rem;">Key Hospitality &amp; Operations Modules:</h4>
-            <ul style="color:var(--muted); padding-left:1.2rem; margin-bottom:1.25rem;">
+            <p>Professional facility operations training for hotels, hospitals, and corporate campuses covering hygiene, equipment, and guest care.</p>
+            <div class="trade-meta-strip">
+              <div><span>Duration</span><strong>1 Year</strong></div>
+              <div><span>Intake</span><strong>24 Seats (1 Unit)</strong></div>
+              <div><span>NSQF</span><strong>Level 3</strong></div>
+              <div><span>Eligibility</span><strong>10th Pass, Age 14+</strong></div>
+            </div>
+            <h4>Key Hospitality &amp; Operations Modules</h4>
+            <ul>
               <li>Hotel, hospital &amp; corporate facility cleaning standards and sanitization</li>
               <li>Room division operations, bed making, linen management &amp; laundry care</li>
               <li>Handling industrial floor scrubbers, vacuum machines &amp; eco-safe chemicals</li>
               <li>Front-office etiquette, guest communication, safety &amp; inventory control</li>
             </ul>
-            <div style="margin-top:auto; display:flex; gap:0.65rem; flex-wrap:wrap;">
-              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus PDF</a>
-              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Housekeeping →</a>
+            <h4>Career Opportunities</h4>
+            <div class="career-pills">
+              <span>Hospitality Housekeeping Associate</span>
+              <span>Healthcare Facility Supervisor</span>
+              <span>Corporate Facility Operations</span>
+            </div>
+            <div class="card-foot">
+              <a href="https://bharatskills.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">DGT Syllabus (Bharat Skills)</a>
+              <a href="admissions.html#apply" class="btn btn-primary btn-sm">Apply for Housekeeping <span class="arrow">→</span></a>
             </div>
           </article>
-        </div>
-
-        <!-- Weekly Timetable Breakdown -->
-        <div class="card" style="margin-top:1.75rem;">
-          <h3>Weekly Training Timetable Structure (40 Hours / Week · Monday to Saturday)</h3>
-          <div class="disclosure-grid" style="margin-top:0.75rem;">
-            <div class="disclosure-item">
-              <dt>Trade Practical (Workshop / Lab)</dt>
-              <dd>26 Hours / Week (65%)</dd>
-            </div>
-            <div class="disclosure-item">
-              <dt>Trade Theory</dt>
-              <dd>6 Hours / Week (15%)</dd>
-            </div>
-            <div class="disclosure-item">
-              <dt>Workshop Calculation &amp; Engg. Drawing</dt>
-              <dd>4 Hours / Week (10%)</dd>
-            </div>
-            <div class="disclosure-item">
-              <dt>Employability Skills &amp; Library</dt>
-              <dd>4 Hours / Week (10%)</dd>
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. ACADEMIC CALENDAR -->
-    <section id="calendar">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Session Schedule</span>
-          <h2>Academic Calendar &amp; AITT Exam Timeline.</h2>
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <span class="eyebrow">Academic Schedule &amp; Enrollment</span>
+          <h2>Check Academic Calendar or Apply for Admission.</h2>
+          <p>View the 40-hour weekly timetable breakdown and AITT exam schedule in Student Corner, or submit your admission inquiry online.</p>
         </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Academic Milestone</th>
-                <th>Tentative Schedule</th>
-                <th>Details</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Admission &amp; Counseling</strong></td>
-                <td>May – August</td>
-                <td>WBSCTVESD online counseling &amp; direct institute registration</td>
-              </tr>
-              <tr>
-                <td><strong>Commencement of Academic Session</strong></td>
-                <td>September</td>
-                <td>Induction programme, safety briefing &amp; toolkit distribution</td>
-              </tr>
-              <tr>
-                <td><strong>Quarterly Formative Assessments (FA-1 &amp; FA-2)</strong></td>
-                <td>December &amp; March</td>
-                <td>Internal practical job evaluation &amp; sessional marks upload on NCVT MIS</td>
-              </tr>
-              <tr>
-                <td><strong>Pre-AITT CBT Mock Examinations</strong></td>
-                <td>May – June</td>
-                <td>Computer-based practice tests on Trade Theory &amp; Employability Skills</td>
-              </tr>
-              <tr>
-                <td><strong>All India Trade Test (AITT) Practical &amp; CBT</strong></td>
-                <td>July – August</td>
-                <td>Final NCVT examination conducted by DGT, New Delhi</td>
-              </tr>
-            </tbody>
-          </table>
+        <div>
+          <a href="admissions.html" class="btn btn-primary">Admission Process &amp; Fees <span class="arrow">→</span></a>
+          <a href="student-corner.html#calendar" class="btn btn-outline">Academic Calendar</a>
         </div>
       </div>
     </section>
@@ -323,44 +390,55 @@
         <div class="footer-brand">
           <a href="../index.html" class="brand">
             <span class="brand-logo-wrap"><img src="../assets/images/brand/logo.png" alt="Tagore Institute Logo"></span>
-            <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · MIS Code: PR19000247</small></span>
+            <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · NCVT MIS: PR19000247</small></span>
           </a>
-          <p>Managed by Acharya Jagadish Chandra Bose Foundation. Affiliated to NCVT, Directorate General of Training (DGT), New Delhi.</p>
+          <p>Managed by Acharya Jagadish Chandra Bose Foundation. Affiliated to NCVT, Directorate General of Training (DGT), New Delhi, offering 5 skill-oriented CTS trades in Birbhum.</p>
         </div>
         <div>
-          <h4>Approved Trades</h4>
+          <h4>Quick Links</h4>
           <ul>
-            <li><a href="trades.html#electrician">Electrician (2 Years)</a></li>
-            <li><a href="trades.html#fitter">Fitter (2 Years)</a></li>
-            <li><a href="trades.html#copa">COPA (1 Year)</a></li>
-            <li><a href="trades.html#solar">Solar Technician (1 Year)</a></li>
-            <li><a href="trades.html#housekeeping">Housekeeping (1 Year)</a></li>
+            <li><a href="about.html">About Us &amp; Disclosures</a></li>
+            <li><a href="trades.html">Trades &amp; Seat Matrix</a></li>
+            <li><a href="faculty.html">Faculty &amp; Staff</a></li>
+            <li><a href="facilities.html">Campus &amp; Infrastructure</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
           </ul>
         </div>
         <div>
-          <h4>Admissions &amp; Student Info</h4>
+          <h4>Academics &amp; Students</h4>
           <ul>
-            <li><a href="admissions.html#process">Admission Process</a></li>
-            <li><a href="admissions.html#fees">Fee Structure</a></li>
-            <li><a href="admissions.html#scholarships">SVMCM &amp; Oasis Scholarships</a></li>
+            <li><a href="admissions.html">Admissions &amp; Fees</a></li>
+            <li><a href="notices.html">Notices &amp; Circulars</a></li>
+            <li><a href="student-corner.html">Student Corner</a></li>
+            <li><a href="student-corner.html#calendar">Academic Calendar</a></li>
             <li><a href="contact.html#grievance">Anti-Ragging &amp; Grievance</a></li>
           </ul>
         </div>
         <div>
-          <h4>Campus Address</h4>
+          <h4>Contact Us</h4>
           <ul>
-            <li>Santiniketan – Illambazar Road</li>
-            <li>Banavilla, Daranda, Bolpur, Birbhum – 731236</li>
-            <li><a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a></li>
+            <li>
+              <span class="footer-contact-label">Address</span>
+              Santiniketan – Illambazar Road, Vill: Banavilla, P.O.: Daranda, Bolpur, Birbhum – 731236, WB
+            </li>
+            <li>
+              <span class="footer-contact-label">Email</span>
+              <a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a>
+            </li>
+            <li>
+              <span class="footer-contact-label">Phone &amp; Hours</span>
+              +91 [Update Official Campus Phone] (Mon–Sat, 9:30 AM – 5:00 PM)
+            </li>
           </ul>
         </div>
       </div>
       <div class="footer-base">
         <span>© 2026 Tagore Institute of Art and Education Private ITI (MIS: PR19000247). All rights reserved.</span>
-        <span>Managed by Acharya Jagadish Chandra Bose Foundation</span>
+        <span>Managed by Acharya Jagadish Chandra Bose Foundation · Affiliated to NCVT, New Delhi</span>
       </div>
     </div>
   </footer>
 
+  <script defer src="../assets/js/main.js"></script>
 </body>
 </html>

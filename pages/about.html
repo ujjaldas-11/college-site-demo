@@ -2,31 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About &amp; DGT Disclosures — Tagore Institute of Art and Education Private ITI</title>
-  <meta name="description" content="Mandatory DGT/NCVT disclosures, MIS Code PR19000247, Acharya Jagadish Chandra Bose Foundation trust details, Managing Committee, and Faculty Directory.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>About Us &amp; DGT Disclosures — Tagore Institute of Art and Education Private ITI</title>
+  <meta name="description" content="College profile, history, vision and mission, Principal's message, mandatory DGT/NCVT disclosures (MIS PR19000247), and Managing Committee of Tagore Private ITI.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/global.css">
-  <link rel="stylesheet" href="../assets/css/about.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
 </head>
 <body>
 
   <a href="#main" class="skip-link">Skip to content</a>
-  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" tabindex="-1">
 
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div class="top-bar-badges">
-        <span>NCVT MIS Code: <strong>PR19000247</strong></span>
-        <span>Managing Trust: <strong>Acharya Jagadish Chandra Bose Foundation</strong></span>
+  <!-- TOP ANNOUNCEMENT MARQUEE BAR -->
+  <div class="top-bar" aria-label="Important institute announcements">
+    <div class="container top-marquee-wrap">
+      <span class="top-marquee-badge">
+        <span class="top-marquee-dot" aria-hidden="true"></span>
+        NCVT · PR19000247
+      </span>
+      <div class="top-marquee-viewport">
+        <div class="top-marquee-track">
+          <div class="top-marquee-group">
+            <span>Admissions Open 2026–27: <a href="admissions.html">Electrician, Fitter, COPA, Solar Technician &amp; Housekeeping</a></span>
+            <span>Affiliated to <strong>NCVT / DGT, New Delhi</strong> · WBSCTVESD Counseling &amp; Direct Quota</span>
+            <span>Scholarships: <a href="admissions.html#scholarships">SVMCM, Oasis (SC/ST/OBC), NSP &amp; Aikyashree Verification Support</a></span>
+            <span><a href="student-corner.html#placement">NAPS Apprenticeship &amp; Placement Cell Active</a> · 70%+ Hands-On Practicals</span>
+            <span>Campus: Daranda, Bolpur, Birbhum – 731236 · <a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a></span>
+          </div>
+          <div class="top-marquee-group" aria-hidden="true">
+            <span>Admissions Open 2026–27: <a href="admissions.html" tabindex="-1">Electrician, Fitter, COPA, Solar Technician &amp; Housekeeping</a></span>
+            <span>Affiliated to <strong>NCVT / DGT, New Delhi</strong> · WBSCTVESD Counseling &amp; Direct Quota</span>
+            <span>Scholarships: <a href="admissions.html#scholarships" tabindex="-1">SVMCM, Oasis (SC/ST/OBC), NSP &amp; Aikyashree Verification Support</a></span>
+            <span><a href="student-corner.html#placement" tabindex="-1">NAPS Apprenticeship &amp; Placement Cell Active</a> · 70%+ Hands-On Practicals</span>
+            <span>Campus: Daranda, Bolpur, Birbhum – 731236 · <a href="mailto:tagoreitiprincipal@gmail.com" tabindex="-1">tagoreitiprincipal@gmail.com</a></span>
+          </div>
+        </div>
       </div>
-      <div class="top-bar-links">
-        <a href="#disclosures">DGT Disclosures</a>
-        <a href="#trust">Managing Committee</a>
-        <a href="#faculty">Faculty Directory</a>
-      </div>
+      <button type="button" class="top-marquee-toggle" data-marquee-toggle aria-label="Pause announcement ticker">Pause</button>
     </div>
   </div>
 
@@ -34,17 +48,59 @@
     <div class="container nav-wrap">
       <a href="../index.html" class="brand">
         <span class="brand-logo-wrap"><img src="../assets/images/brand/logo.png" alt="Tagore Institute of Art and Education Private ITI Logo"></span>
-        <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · NCVT MIS: PR19000247</small></span>
+        <!-- <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · NCVT MIS: PR19000247</small></span> -->
       </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
-        <a href="about.html" aria-current="page">About &amp; Disclosures</a>
-        <a href="trades.html">Trades &amp; Seat Matrix</a>
-        <a href="facilities.html">Infrastructure</a>
-        <a href="contact.html">Contact</a>
-        <a href="admissions.html" class="nav-cta">Admissions</a>
+
+      <button type="button" class="menu-button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn is-active" aria-expanded="false" aria-controls="menu-about">
+              About Us
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-about" class="dropdown-menu" hidden>
+              <li><a href="about.html#profile" aria-current="page">College Profile</a></li>
+              <li><a href="about.html#history">History &amp; Trust</a></li>
+              <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+              <li><a href="about.html#principal-message">Principal's Message</a></li>
+              <li><a href="about.html#disclosures">DGT Disclosures</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="menu-academics">
+              Academics
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-academics" class="dropdown-menu" hidden>
+              <li><a href="trades.html">Trades / Courses</a></li>
+              <li><a href="faculty.html">Faculty &amp; Staff</a></li>
+              <li><a href="admissions.html">Admission</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="menu-campus">
+              Campus
+              <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul id="menu-campus" class="dropdown-menu" hidden>
+              <li><a href="facilities.html#infra-specs">Infrastructure</a></li>
+              <li><a href="facilities.html#labs">Laboratories</a></li>
+              <li><a href="facilities.html#workshops">Workshops</a></li>
+              <li><a href="facilities.html#library">Library &amp; Classrooms</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="notices.html" class="nav-link">Notices</a></li>
+          <li class="nav-item"><a href="student-corner.html" class="nav-link">Student Corner</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-item"><a href="admissions.html#apply" class="nav-cta-btn">Apply Now</a></li>
+        </ul>
       </nav>
-      <label for="nav-toggle" class="menu-button" aria-label="Toggle menu"><span></span><span></span><span></span></label>
     </div>
   </header>
 
@@ -52,21 +108,160 @@
 
     <header class="page-hero">
       <div class="container">
-        <p class="crumbs"><a href="../index.html">Home</a> / About &amp; Mandatory Disclosures</p>
-        <span class="eyebrow">DGT / NCVT Transparency Portal</span>
-        <h1>Institute Profile &amp; Mandatory Regulatory Disclosures.</h1>
+        <p class="crumbs"><a href="../index.html">Home</a> / About Us</p>
+        <span class="eyebrow">Institutional Profile &amp; Governance</span>
+        <h1>About Tagore Institute of Art and Education Private ITI.</h1>
         <p class="lead">
-          Published in compliance with Directorate General of Training (DGT), Ministry of Skill Development &amp; Entrepreneurship (MSDE) transparency norms.
+          Committed to delivering NCVT-affiliated Craftsman Training Scheme (CTS) education in Birbhum with transparency, discipline, and modern shop-floor training.
         </p>
       </div>
     </header>
 
-    <!-- 1. MANDATORY DGT / NCVT AFFILIATION DISCLOSURES -->
-    <section id="disclosures">
+    <div class="subnav-strip">
+      <div class="container subnav-links">
+        <a href="#profile">College Profile</a>
+        <a href="#history">History &amp; Trust</a>
+        <a href="#vision-mission">Vision &amp; Mission</a>
+        <a href="#principal-message">Principal's Message</a>
+        <a href="#disclosures">DGT Disclosures</a>
+        <a href="#trust">Managing Committee</a>
+      </div>
+    </div>
+
+    <!-- 1. COLLEGE PROFILE -->
+    <section id="profile" class="section-white">
+      <div class="container split-feature">
+        <div class="feature-media reveal-item">
+          <img src="../assets/images/campus/campus-1.jpg" alt="Main campus building of Tagore Institute of Art and Education Private ITI">
+        </div>
+        <div>
+          <span class="eyebrow">College Profile</span>
+          <h2>Skill-first vocational education near Bolpur, Birbhum.</h2>
+          <p>
+            <strong>Tagore Institute of Art and Education Private ITI</strong> (NCVT MIS Code: <strong>PR19000247</strong>) is a self-financed Private Industrial Training Institute located along Santiniketan – Illambazar Road at Banavilla, Daranda, Birbhum.
+          </p>
+          <p>
+            Affiliated to the <strong>National Council for Vocational Training (NCVT)</strong> under the Directorate General of Training (DGT), Ministry of Skill Development &amp; Entrepreneurship (MSDE), New Delhi, and functioning under the Directorate of Industrial Training, Government of West Bengal, the institute currently offers <strong>5 NCVT trades</strong> with a combined annual intake of <strong>172 seats</strong>.
+          </p>
+          <div class="card-foot" style="padding-top:0.5rem;">
+            <a href="trades.html" class="btn btn-navy btn-sm">Explore All 5 Trades <span class="arrow">→</span></a>
+            <a href="faculty.html" class="btn btn-outline btn-sm">Meet Faculty &amp; Staff</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HISTORY & MANAGING TRUST -->
+    <section id="history" class="section-tinted">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">History &amp; Heritage</span>
+            <h2>Established by Acharya Jagadish Chandra Bose Foundation.</h2>
+          </div>
+          <p class="lead">Rooted in empowering rural and semi-urban youth across Birbhum and neighbouring districts with employable technical skills.</p>
+        </div>
+
+        <div class="auto-grid-2">
+          <article class="card">
+            <span class="badge gold" style="align-self:flex-start; margin-bottom:0.75rem;">Institutional Foundation</span>
+            <h3>Founding Purpose &amp; Growth</h3>
+            <p>
+              Conceived under the aegis of the <strong>Acharya Jagadish Chandra Bose Foundation</strong> (Established: <strong>[Update Founding Year]</strong>), the institute was set up at Daranda near Santiniketan–Bolpur to bridge the shortage of accredited technical and industrial skill centres in the region.
+            </p>
+            <p>
+              Aligned with the Skill India mission and DGT norms, the campus has steadily built dedicated workshops for Electrician, Fitter, and Solar Technician trades alongside a networked COPA computer laboratory and Hospitality training unit.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge blue" style="align-self:flex-start; margin-bottom:0.75rem;">Recognition &amp; Affiliation</span>
+            <h3>NCVT / DGT &amp; State Council Alignment</h3>
+            <p>
+              The institute operates under NCVT affiliation (DGT Order Reference: <strong>DGT-6/24/2018-TC</strong> — [Update exact DGT Order No. &amp; Date from Affiliation Certificate]) with MIS Code <strong>PR19000247</strong>.
+            </p>
+            <p>
+              Admissions are conducted transparently through the <strong>West Bengal State Council for Technical &amp; Vocational Education and Skill Development (WBSCTVESD)</strong> centralized counseling as well as Direct Management Quota as per state norms.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. VISION, MISSION & INSTITUTIONAL OBJECTIVES -->
+    <section id="vision-mission" class="section-white">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Section 01 · Regulatory Credentials</span>
-          <h2>NCVT / DGT Affiliation &amp; Registration Details.</h2>
+          <span class="eyebrow">Guiding Principles</span>
+          <h2>Vision, Mission &amp; Institutional Objectives.</h2>
+        </div>
+
+        <div class="vm-grid" style="margin-bottom:2rem;">
+          <article class="vm-card">
+            <span class="badge" style="margin-bottom:0.75rem;">Our Vision</span>
+            <h3>Skilled Youth, Self-Reliant Communities</h3>
+            <p>
+              To be a trusted centre of vocational excellence in Birbhum that transforms Class 10th learners into safety-conscious, industry-ready technicians and entrepreneurs capable of contributing to India's industrial and green-energy growth.
+            </p>
+          </article>
+
+          <article class="vm-card accent-top">
+            <span class="badge gold" style="margin-bottom:0.75rem;">Our Mission</span>
+            <h3>Hands-On Discipline &amp; Accessible Training</h3>
+            <p>
+              To deliver DGT-compliant CTS instruction with 65%–70%+ practical workshop exposure, modern testing apparatus, CBT examination readiness, NAPS apprenticeship linkage, and equitable access through government scholarships.
+            </p>
+          </article>
+        </div>
+
+        <h3 style="margin-bottom:1rem;">Core Institutional Objectives</h3>
+        <ul class="objectives-list">
+          <li><strong>100% NCVT Compliance:</strong> Uphold DGT standards in workshop space, 3-phase power load, machinery, and CITS-certified instruction.</li>
+          <li><strong>Practical Competence:</strong> Dedicate 26 out of 40 weekly hours to live shop-floor practicals, safety drills, and job execution.</li>
+          <li><strong>AITT &amp; Digital Readiness:</strong> Conduct regular formative assessments and Bharat Skills CBT mock exams for AITT success.</li>
+          <li><strong>Placement &amp; NAPS Support:</strong> Connect graduates with industrial employers and National Apprenticeship Promotion Scheme opportunities.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. PRINCIPAL'S MESSAGE -->
+    <section id="principal-message" class="section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">From the Principal's Desk</span>
+          <h2>Message to Students &amp; Parents.</h2>
+        </div>
+
+        <div class="principal-spotlight reveal-item">
+          <div class="principal-spotlight-img">
+            <img src="../assets/images/campus/principal.jpg" alt="Principal of Tagore Institute of Art and Education Private ITI">
+          </div>
+          <div>
+            <h3>Building Careers Through Hands-On Craftsmanship</h3>
+            <p>
+              Dear Trainees and Parents, welcome to <strong>Tagore Institute of Art and Education Private ITI</strong>. In an evolving industrial economy across power, manufacturing, renewable solar energy, IT services, and hospitality, certified practical skill is the most reliable foundation for long-term employment.
+            </p>
+            <p>
+              At our Daranda campus, every trainee receives structured guidance from CITS/ToT-certified instructors across a 40-hour weekly schedule combining Workshop Practicals, Trade Theory, Workshop Calculation &amp; Engineering Drawing, and Employability Skills. Beyond classroom learning, we actively assist eligible students with SVMCM, Oasis, NSP, and Aikyashree scholarships as well as NAPS apprenticeship registration.
+            </p>
+            <p style="margin-bottom:0.75rem;">
+              I invite you to visit our campus, inspect our workshops and computer lab, and join a disciplined learning community dedicated to your technical growth.
+            </p>
+            <div style="padding-top:0.85rem; border-top:1px solid var(--line);">
+              <strong style="color:var(--navy); font-family:'Space Grotesk', sans-serif; display:block;">[Update Principal Name]</strong>
+              <span style="color:var(--muted); font-size:0.9rem;">Principal · Tagore Institute of Art and Education Private ITI · MIS: PR19000247</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MANDATORY DGT / NCVT AFFILIATION DISCLOSURES -->
+    <section id="disclosures" class="section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Regulatory Credentials</span>
+          <h2>NCVT / DGT Affiliation &amp; Registration Disclosures.</h2>
         </div>
 
         <div class="table-wrap">
@@ -96,7 +291,7 @@
               </tr>
               <tr>
                 <td><strong>DGT Affiliation Order No. &amp; Date</strong></td>
-                <td>DGT-6/24/2018-TC (Update exact DGT Order No. &amp; Date from Affiliation Certificate)</td>
+                <td>DGT-6/24/2018-TC [Update exact DGT Order No. &amp; Date from Affiliation Certificate]</td>
               </tr>
               <tr>
                 <td><strong>Managing Trust / Society</strong></td>
@@ -120,15 +315,15 @@
       </div>
     </section>
 
-    <!-- 2. MANAGING TRUST & COMMITTEE -->
+    <!-- 6. MANAGING COMMITTEE -->
     <section id="trust" class="section-tinted">
       <div class="container">
         <div class="section-head split">
           <div>
-            <span class="eyebrow">Section 02 · Governance</span>
-            <h2>Acharya Jagadish Chandra Bose Foundation &amp; Managing Committee.</h2>
+            <span class="eyebrow">Governance</span>
+            <h2>Managing Committee — Acharya Jagadish Chandra Bose Foundation.</h2>
           </div>
-          <p class="lead">Committed to uplifting rural and semi-urban youth in Birbhum district through accredited vocational education.</p>
+          <a href="faculty.html" class="btn btn-navy btn-sm">View Full Faculty &amp; Staff Directory <span class="arrow">→</span></a>
         </div>
 
         <div class="table-wrap">
@@ -178,93 +373,17 @@
       </div>
     </section>
 
-    <!-- 3. FACULTY & STAFF DIRECTORY -->
-    <section id="faculty">
-      <div class="container">
-        <div class="section-head split">
-          <div>
-            <span class="eyebrow">Section 03 · Academic &amp; Workshop Team</span>
-            <h2>Faculty &amp; Instructional Staff Directory.</h2>
-          </div>
-          <p class="lead">Qualified Principal and Trade Instructors holding Diploma / B.Tech / NTC credentials along with DGT Craft Instructor Training Scheme (CITS) certification.</p>
-        </div>
-
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Sl. No.</th>
-                <th>Faculty / Staff Name</th>
-                <th>Designation</th>
-                <th>Trade / Department</th>
-                <th>Technical Qualification &amp; CITS Status</th>
-                <th>Experience</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>01</td>
-                <td><strong>Principal</strong> [Update Name]</td>
-                <td>Principal</td>
-                <td>Administration &amp; Academics</td>
-                <td>B.Tech / Diploma in Engineering</td>
-                <td>5+ Years</td>
-              </tr>
-              <tr>
-                <td>02</td>
-                <td><strong>Instructor 01</strong> [Update Name]</td>
-                <td>Vocational Instructor</td>
-                <td>Electrician</td>
-                <td>Diploma / NTC in Electrician + CITS Certified</td>
-                <td>4+ Years</td>
-              </tr>
-              <tr>
-                <td>03</td>
-                <td><strong>Instructor 02</strong> [Update Name]</td>
-                <td>Vocational Instructor</td>
-                <td>Electrician</td>
-                <td>NTC / NAC in Electrician + CITS Certified</td>
-                <td>3+ Years</td>
-              </tr>
-              <tr>
-                <td>04</td>
-                <td><strong>Instructor 03</strong> [Update Name]</td>
-                <td>Vocational Instructor</td>
-                <td>COPA</td>
-                <td>BCA / MCA / B.Sc (IT) + CITS Certified</td>
-                <td>4+ Years</td>
-              </tr>
-              <tr>
-                <td>05</td>
-                <td><strong>Instructor 04</strong> [Update Name]</td>
-                <td>Workshop Calculation &amp; Engg. Drawing Instructor</td>
-                <td>Allied Subjects</td>
-                <td>Diploma in Mechanical / Electrical Engineering</td>
-                <td>3+ Years</td>
-              </tr>
-              <tr>
-                <td>06</td>
-                <td><strong>Instructor 05</strong> [Update Name]</td>
-                <td>Employability Skills Instructor</td>
-                <td>Soft Skills &amp; IT Literacy</td>
-                <td>MBA / Graduate with DGT ToT Certification</td>
-                <td>3+ Years</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
     <section class="cta-band">
       <div class="container cta-inner">
         <div>
-          <span class="eyebrow" style="color: var(--lime);">Next: Trade &amp; Intake Details</span>
-          <h2>Inspect Approved Trades, Units &amp; Seat Matrix.</h2>
-          <p>View sanctioned shift intake, NSQF levels, and weekly practical hours.</p>
+          <span class="eyebrow">Explore Academics</span>
+          <h2>Review Approved Trades, Faculty &amp; Campus Facilities.</h2>
+          <p>Inspect sanctioned seat intake, CITS-certified instructors, and DGT-norm workshops.</p>
         </div>
-        <a href="trades.html" class="btn btn-primary">View Trades &amp; Seat Matrix <span class="arrow">→</span></a>
+        <div>
+          <a href="trades.html" class="btn btn-primary">Trades &amp; Seat Matrix <span class="arrow">→</span></a>
+          <a href="faculty.html" class="btn btn-outline">Faculty Directory</a>
+        </div>
       </div>
     </section>
 
@@ -276,43 +395,55 @@
         <div class="footer-brand">
           <a href="../index.html" class="brand">
             <span class="brand-logo-wrap"><img src="../assets/images/brand/logo.png" alt="Tagore Institute Logo"></span>
-            <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · MIS Code: PR19000247</small></span>
+            <span class="brand-text">Tagore Institute of Art &amp; Education<small>Private ITI · NCVT MIS: PR19000247</small></span>
           </a>
-          <p>Managed by Acharya Jagadish Chandra Bose Foundation. Affiliated to NCVT, Directorate General of Training (DGT), New Delhi.</p>
+          <p>Managed by Acharya Jagadish Chandra Bose Foundation. Affiliated to NCVT, Directorate General of Training (DGT), New Delhi, offering 5 skill-oriented CTS trades in Birbhum.</p>
         </div>
         <div>
-          <h4>Mandatory Disclosures</h4>
+          <h4>Quick Links</h4>
           <ul>
-            <li><a href="about.html#disclosures">Affiliation &amp; MIS Code</a></li>
-            <li><a href="about.html#trust">Managing Trust &amp; Committee</a></li>
-            <li><a href="trades.html#seat-matrix">Trade &amp; Seat Matrix</a></li>
-            <li><a href="facilities.html#infra-specs">Infrastructure &amp; Power Load</a></li>
+            <li><a href="about.html">About Us &amp; Disclosures</a></li>
+            <li><a href="trades.html">Trades &amp; Seat Matrix</a></li>
+            <li><a href="faculty.html">Faculty &amp; Staff</a></li>
+            <li><a href="facilities.html">Campus &amp; Infrastructure</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
           </ul>
         </div>
         <div>
-          <h4>Admissions &amp; Student Info</h4>
+          <h4>Academics &amp; Students</h4>
           <ul>
-            <li><a href="admissions.html#process">Admission Process</a></li>
-            <li><a href="admissions.html#fees">Fee Structure</a></li>
-            <li><a href="admissions.html#scholarships">SVMCM &amp; Oasis Scholarships</a></li>
+            <li><a href="admissions.html">Admissions &amp; Fees</a></li>
+            <li><a href="notices.html">Notices &amp; Circulars</a></li>
+            <li><a href="student-corner.html">Student Corner</a></li>
+            <li><a href="student-corner.html#calendar">Academic Calendar</a></li>
             <li><a href="contact.html#grievance">Anti-Ragging &amp; Grievance</a></li>
           </ul>
         </div>
         <div>
-          <h4>Campus Address</h4>
+          <h4>Contact Us</h4>
           <ul>
-            <li>Santiniketan – Illambazar Road</li>
-            <li>Banavilla, Daranda, Bolpur, Birbhum – 731236</li>
-            <li><a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a></li>
+            <li>
+              <span class="footer-contact-label">Address</span>
+              Santiniketan – Illambazar Road, Vill: Banavilla, P.O.: Daranda, Bolpur, Birbhum – 731236, WB
+            </li>
+            <li>
+              <span class="footer-contact-label">Email</span>
+              <a href="mailto:tagoreitiprincipal@gmail.com">tagoreitiprincipal@gmail.com</a>
+            </li>
+            <li>
+              <span class="footer-contact-label">Phone &amp; Hours</span>
+              +91 [Update Official Campus Phone] (Mon–Sat, 9:30 AM – 5:00 PM)
+            </li>
           </ul>
         </div>
       </div>
       <div class="footer-base">
         <span>© 2026 Tagore Institute of Art and Education Private ITI (MIS: PR19000247). All rights reserved.</span>
-        <span>Managed by Acharya Jagadish Chandra Bose Foundation</span>
+        <span>Managed by Acharya Jagadish Chandra Bose Foundation · Affiliated to NCVT, New Delhi</span>
       </div>
     </div>
   </footer>
 
+  <script defer src="../assets/js/main.js"></script>
 </body>
 </html>
