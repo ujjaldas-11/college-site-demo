@@ -588,50 +588,6 @@
 .infra-body p { margin: 0; font-size: 0.9rem; color: var(--muted); }
 
 /* =====================================================================
-   SECTION 7: LATEST NOTICES
-   ===================================================================== */
-.notices-panel {
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-sm);
-  overflow: hidden;
-}
-.notice-row {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  gap: 0.75rem 1.25rem;
-  align-items: center;
-  padding: 1.1rem 1.35rem;
-  border-bottom: 1px solid var(--line);
-  transition: background-color 0.16s;
-}
-.notice-row:last-child { border-bottom: 0; }
-@media (hover: hover) {
-  .notice-row:hover { background: var(--tint); }
-}
-.notice-date-pill {
-  padding: 0.45rem 0.75rem;
-  border-radius: var(--radius-sm);
-  background: var(--blue-soft);
-  color: var(--navy);
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-align: center;
-  white-space: nowrap;
-}
-.notice-row-main h3 {
-  margin: 0.25rem 0 0.2rem;
-  font-size: 1rem;
-}
-.notice-row-main p {
-  margin: 0;
-  font-size: 0.88rem;
-  color: var(--muted);
-}
-
-/* =====================================================================
    SECTION 8: STATISTICS BAND
    ===================================================================== */
 .stat {
@@ -749,13 +705,6 @@
   }
   .principal-photo {
     max-width: 260px;
-  }
-  .notice-row {
-    grid-template-columns: 1fr;
-    gap: 0.5rem;
-  }
-  .notice-date-pill {
-    justify-self: start;
   }
 }
 

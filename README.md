@@ -25,7 +25,7 @@
 
 The official static web portal for **Tagore Institute of Art and Education Private ITI**, built with semantic **HTML5**, modular **CSS3**, and vanilla **JavaScript** (zero build steps or external frameworks required).
 
-Designed for prospective students, parents, instructors, and regulatory transparency, the website provides complete details on NCVT/DGT disclosures, approved CTS trades, faculty & staff, workshops & infrastructure, notices, student resources, and online admission inquiries.
+Designed for prospective students, parents, instructors, and regulatory transparency, the website provides complete details on NCVT/DGT disclosures, approved CTS trades, faculty & staff, workshops & infrastructure, student resources, and online admission inquiries.
 
 ---
 
@@ -86,11 +86,10 @@ Designed for prospective students, parents, instructors, and regulatory transpar
 
 ## Key Features
 
-- **Top Announcement Marquee:** Smooth infinite-scrolling notice strip with pinned `NCVT · PR19000247` badge, clickable links, hover/focus pause, and a dedicated **Pause / Play** button.
+- **Top Announcement Marquee:** Smooth infinite-scrolling announcement strip with pinned `NCVT · PR19000247` badge, clickable links, hover/focus pause, and a dedicated **Pause / Play** button.
 - **Full-Width Campus Hero Carousel:** 3-second auto-advancing slideshow featuring overlay titles, descriptions, **Apply Now** / **Explore** buttons, progress-animated indicators, touch swipe, and Pause/Play + keyboard navigation.
-- **Accessible Dropdown Navigation & Mobile Drawer:** Unified 8-item navbar (`Home`, `About Us`, `Academics`, `Campus`, `Gallery`, `Notices`, `Student Corner`, `Contact Us`) + `Apply Now` CTA, supporting desktop hover-preview, click-pinning, and a responsive tablet/mobile drawer.
+- **Accessible Dropdown Navigation & Mobile Drawer:** Unified 7-item navbar (`Home`, `About Us`, `Academics`, `Campus`, `Gallery`, `Student Corner`, `Contact Us`) + `Apply Now` CTA, supporting desktop hover-preview, click-pinning, and a responsive tablet/mobile drawer.
 - **Interactive Photo Gallery & Lightbox:** Category filters (`Campus`, `Workshops`, `Students`, `Sports`, `Cultural Activities`, `Events`, `Other Activities`) with a native `<dialog>` lightbox and Previous/Next keyboard navigation.
-- **Searchable Notice Board:** Live keyword search, category filters, and a printable circular preview `<dialog>` modal.
 - **Validated Admission & Contact Forms:** Client-side validation for required fields, phone numbers, email addresses, and Class 10th percentage with inline error messaging.
 - **Responsive & Motion-Aware:** Fluid layouts across 4K monitors, desktops, tablets, and mobile viewports down to `320px`, with `prefers-reduced-motion` support throughout.
 
@@ -112,13 +111,12 @@ Designed for prospective students, parents, instructors, and regulatory transpar
 
 | Page | Path | Purpose |
 | :--- | :--- | :--- |
-| **Home** | [`index.html`](index.html) | Hero campus carousel, highlights, about, trades, principal's message, infrastructure, notices, stats, gallery preview & map |
+| **Home** | [`index.html`](index.html) | Hero campus carousel, highlights, about, trades, principal's message, infrastructure, stats, gallery preview & map |
 | **About Us** | [`pages/about.html`](pages/about.html) | College profile, history & trust, vision & mission, principal's message, DGT disclosures & managing committee |
 | **Trades / Courses** | [`pages/trades.html`](pages/trades.html) | Seat matrix, detailed syllabi, eligibility, intake & career pathways for all 5 trades |
 | **Faculty & Staff** | [`pages/faculty.html`](pages/faculty.html) | Principal profile, CITS-certified vocational & allied instructors, and office staff directory |
 | **Campus & Infrastructure** | [`pages/facilities.html`](pages/facilities.html) | Building overview, DGT space & 20 KW power norms, workshops, computer & solar labs, library & classrooms |
 | **Photo Gallery** | [`pages/gallery.html`](pages/gallery.html) | Filterable campus & workshop photography with interactive lightbox |
-| **Notices** | [`pages/notices.html`](pages/notices.html) | Searchable, filterable notice board with circular summary viewer |
 | **Admissions** | [`pages/admissions.html`](pages/admissions.html) | Eligibility, 4-step procedure, documents, fee table, scholarships & validated admission inquiry form |
 | **Student Corner** | [`pages/student-corner.html`](pages/student-corner.html) | Bharat Skills/NCVT MIS/SIDH portals, academic calendar, 40-hr weekly timetable, AITT exams & NAPS placement |
 | **Contact Us** | [`pages/contact.html`](pages/contact.html) | Campus address, office hours, Google Maps embed, validated enquiry form & Anti-Ragging/Grievance cell |
@@ -135,10 +133,10 @@ college-site-demo/
 │   ├── css/
 │   │   ├── global.css          # Design tokens, marquee, navbar, footer & shared components
 │   │   ├── home.css            # Homepage hero carousel & section layouts
-│   │   └── pages.css           # Internal page layouts, gallery lightbox, notices & forms
+│   │   └── pages.css           # Internal page layouts, gallery lightbox & forms
 │   ├── js/
 │   │   ├── carousel.js         # 3-second auto-advancing campus hero carousel
-│   │   └── main.js             # Dropdowns, mobile menu, marquee toggle, forms, gallery & notices
+│   │   └── main.js             # Dropdowns, mobile menu, marquee toggle, forms & gallery
 │   └── images/
 │       ├── brand/              # Institute logo assets
 │       ├── campus/             # Campus, workshop, lab, library, classroom & principal photos
@@ -150,7 +148,6 @@ college-site-demo/
     ├── facilities.html
     ├── faculty.html
     ├── gallery.html
-    ├── notices.html
     ├── student-corner.html
     └── trades.html
 ```

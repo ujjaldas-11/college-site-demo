@@ -1,6 +1,6 @@
 /* =====================================================================
    pages.css — Shared layouts & components for all internal pages
-   (About, Trades, Faculty, Campus, Gallery, Notices, Admissions,
+   (About, Trades, Faculty, Campus, Gallery, Admissions,
     Student Corner & Contact Us)
    ===================================================================== */
 
@@ -466,73 +466,6 @@ dialog.lightbox-dialog::backdrop {
 }
 
 /* =====================================================================
-   Notices Board & Search
-   ===================================================================== */
-.notices-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.5rem;
-}
-.notice-search-wrap {
-  flex: 1 1 260px;
-  max-width: 380px;
-}
-.notices-grid {
-  display: grid;
-  gap: 1rem;
-}
-.notice-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 1rem 1.5rem;
-  align-items: center;
-  padding: 1.35rem 1.5rem;
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--navy);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-sm);
-}
-.notice-card[hidden] { display: none; }
-.notice-card-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.85rem;
-  margin-bottom: 0.45rem;
-}
-.notice-date {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--muted);
-}
-.notice-card h3 { margin: 0 0 0.35rem; font-size: 1.1rem; }
-.notice-desc { margin: 0; color: var(--muted); font-size: 0.93rem; }
-
-dialog.notice-dialog {
-  width: min(92vw, 620px);
-  padding: 0;
-  border: 1px solid var(--line);
-  border-top: 4px solid var(--accent);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-lg);
-}
-dialog.notice-dialog::backdrop { background: rgba(14, 31, 56, 0.7); }
-.notice-modal-inner { padding: 1.5rem; }
-.notice-modal-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  justify-content: flex-end;
-  margin-top: 1.5rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-}
-
-/* =====================================================================
    Admissions, Forms & Contact
    ===================================================================== */
 .steps-grid {
@@ -704,9 +637,6 @@ body:has(#submitted:target) .submit-notice {
   .principal-spotlight-img {
     max-width: 250px;
   }
-  .notice-card {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 640px) {
@@ -720,6 +650,6 @@ body:has(#submitted:target) .submit-notice {
 }
 
 @media print {
-  .subnav-strip, .filter-bar, .notices-toolbar, .map-frame { display: none !important; }
+  .subnav-strip, .filter-bar, .map-frame { display: none !important; }
   .form-card { box-shadow: none; }
 }

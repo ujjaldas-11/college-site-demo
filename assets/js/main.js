@@ -1,7 +1,7 @@
 /**
  * Tagore Institute of Art and Education Private ITI
  * main.js — Shared Navigation Dropdowns, Mobile Drawer, Form Validation,
- *           Gallery Filter & Lightbox, and Notice Board Search/Filter
+ *           and Gallery Filter & Lightbox
  */
 
 /* =====================================================================
@@ -347,100 +347,7 @@
 })();
 
 /* =====================================================================
-   4. Notices Search, Category Filter & Circular Viewer (pages/notices.html)
-   ===================================================================== */
-(() => {
-  const board = document.querySelector("[data-notices-board]");
-  if (!board) return;
-
-  const searchInput = board.querySelector("[data-notice-search]");
-  const catBtns = Array.from(board.querySelectorAll("[data-notice-filter]"));
-  const cards = Array.from(board.querySelectorAll(".notice-card"));
-  const emptyState = board.querySelector(".notices-empty");
-  const countEl = board.querySelector("[data-notices-count]");
-  const modal = document.getElementById("notice-modal");
-
-  let selectedCat = "all";
-  let query = "";
-
-  const updateNotices = () => {
-    let visibleCount = 0;
-    const q = query.trim().toLowerCase();
-
-    cards.forEach((card) => {
-      const cat = card.dataset.category || "";
-      const text = card.textContent.toLowerCase();
-      const catMatch = selectedCat === "all" || cat === selectedCat;
-      const textMatch = !q || text.includes(q);
-      const show = catMatch && textMatch;
-      card.hidden = !show;
-      if (show) visibleCount += 1;
-    });
-
-    if (emptyState) emptyState.hidden = visibleCount > 0;
-    if (countEl) {
-      countEl.textContent = `Showing ${visibleCount} of ${cards.length} notices`;
-    }
-  };
-
-  catBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      selectedCat = btn.dataset.noticeFilter || "all";
-      catBtns.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-pressed", String(active));
-      });
-      updateNotices();
-    });
-  });
-
-  if (searchInput) {
-    searchInput.addEventListener("input", () => {
-      query = searchInput.value;
-      updateNotices();
-    });
-  }
-
-  if (modal) {
-    const mTitle = modal.querySelector("[data-modal-title]");
-    const mMeta = modal.querySelector("[data-modal-meta]");
-    const mBody = modal.querySelector("[data-modal-body]");
-    const mClose = modal.querySelector("[data-modal-close]");
-    const mPrint = modal.querySelector("[data-modal-print]");
-
-    board.querySelectorAll("[data-open-notice]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const card = btn.closest(".notice-card");
-        if (!card) return;
-        if (mTitle) mTitle.textContent = card.querySelector("h3")?.textContent || "Notice";
-        if (mMeta) {
-          const cat = card.querySelector(".badge")?.textContent || "";
-          const dt = card.querySelector(".notice-date")?.textContent || "";
-          mMeta.textContent = `${cat} · ${dt}`;
-        }
-        if (mBody) {
-          mBody.textContent =
-            card.dataset.fullText ||
-            card.querySelector(".notice-desc")?.textContent ||
-            "";
-        }
-        if (typeof modal.showModal === "function") modal.showModal();
-      });
-    });
-
-    if (mClose) mClose.addEventListener("click", () => modal.close());
-    if (mPrint) mPrint.addEventListener("click", () => window.print());
-    modal.addEventListener("click", (e) => {
-      if (e.target === modal) modal.close();
-    });
-  }
-
-  updateNotices();
-})();
-
-/* =====================================================================
-   5. Top Announcement Marquee Pause/Play Control
+   4. Top Announcement Marquee Pause/Play Control
    ===================================================================== */
 (() => {
   const topBar = document.querySelector(".top-bar");
